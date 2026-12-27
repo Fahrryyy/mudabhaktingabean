@@ -1,0 +1,15 @@
+@media (max-width:1023px){
+.burger{display:block}
+.menu{display:none;position:absolute;top:5rem;left:0;right:0;flex-direction:column;align-items:stretch;background:#fff;padding:1rem 1.25rem 1.5rem;max-height:calc(100vh - 5rem);overflow:auto;border-bottom:3px solid var(--red)}
+.header.open .menu{display:flex}.menu>ul{flex-direction:column;align-items:stretch;gap:0}.menu a,.dropdown-toggle{display:block}.dropdown-menu{position:static;border:0}.menu .btn{text-align:center}
+.hero,.split,.newsgrid{grid-template-columns:1fr}.scene{max-width:30rem;margin:auto}
+.bento,.mosaic{grid-template-columns:1fr 1fr}
+.footer .container{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+.welcome{border-radius:0 4rem 0 0}
+.bento,.footer .container{grid-template-columns:1fr}.prog{grid-area:auto!important}.p0{min-height:18rem}
+.ticket{grid-template-columns:1fr}.date{border-right:0;border-bottom:3px dashed var(--red)}
+.mosaic{grid-auto-rows:9rem}.row{grid-template-columns:6rem 1fr}
+}
+@media (max-width:640px){.ticket>svg{height:11rem}}
