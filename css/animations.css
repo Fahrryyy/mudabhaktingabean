@@ -1,4 +1,31 @@
-.js .reveal{opacity:0;transform:translateY(20px);transition:opacity .6s,transform .6s}
-.js .reveal.seen{opacity:1;transform:none}
-.sun{animation:rise 1.4s ease-out both}@keyframes rise{from{transform:translateY(90px)}}
-@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none}.sun{animation:none}}
+.js .reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity .6s, transform .6s
+}
+
+.js .reveal.seen {
+    opacity: 1;
+    transform: none
+}
+
+.sun {
+    animation: rise 1.4s ease-out both
+}
+
+@keyframes rise {
+    from {
+        transform: translateY(90px)
+    }
+}
+
+@media (prefers-reduced-motion:reduce) {
+    .js .reveal {
+        opacity: 1;
+        transform: none
+    }
+
+    .sun {
+        animation: none
+    }
+}

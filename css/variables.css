@@ -1,2 +1,11 @@
-:root{--red:#C63D2F;--coral:#E25E3E;--orange:#FF9B50;--yellow:#FFBB5C;--white:#FFF;--ink:#2B1512;
---font:"Plus Jakarta Sans",system-ui,sans-serif;--space:clamp(3.5rem,8vw,7rem);--radius:.5rem}
+:root {
+  --red: #c63d2f;
+  --coral: #e25e3e;
+  --orange: #ff9b50;
+  --yellow: #ffbb5c;
+  --white: #fff;
+  --ink: #2b1512;
+  --font: "Plus Jakarta Sans", system-ui, sans-serif;
+  --space: clamp(3.5rem, 8vw, 7rem);
+  --radius: 0.5rem;
+}
