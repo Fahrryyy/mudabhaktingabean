@@ -1,187 +1,62 @@
-.skip {
-    position: absolute;
-    left: -999px
-}
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; z-index: 40; background: #fff; padding: 0.5rem 0.8rem; }
+.icon { width: 2rem; height: 2rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 
-.skip:focus {
-    left: 1rem;
-    top: 1rem;
-    z-index: 30;
-    background: #fff;
-    padding: .5rem
-}
-
-.icon {
-    width: 2rem;
-    height: 2rem;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 1.7;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    flex: none
-}
-
-.topbar {
-    background: var(--ink);
-    color: #fff;
-    font-size: .8rem
-}
-
-.topbar .container {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: .25rem;
-    padding-block: .45rem
-}
-
-.topbar .icon {
-    width: 1rem;
-    height: 1rem;
-    display: inline;
-    vertical-align: -3px;
-    margin-right: .4rem
-}
+.topbar { background: var(--red); color: #fff; font-size: 0.82rem; font-weight: 500; }
+.topbar .container { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; padding-block: 0.42rem; }
+.topbar .icon { width: 0.95rem; height: 0.95rem; display: inline; vertical-align: -2px; margin-right: 0.35rem; }
+.topbar .cms { opacity: 0.75; font-weight: 600; pointer-events: none; }
 
 .header {
-    position: sticky;
-    top: 0;
-    z-index: 20;
-    background: #fff;
-    height: 5rem;
-    transition: box-shadow .25s
+  position: sticky; top: 0; z-index: 20;
+  height: var(--nav);
+  background: rgba(255, 248, 239, 0.78);
+  backdrop-filter: blur(10px);
+  transition: background 0.35s ease, box-shadow 0.35s ease;
 }
-
-.header.solid {
-    box-shadow: 0 6px 24px #2b151218
+.header.solid { background: rgba(255, 248, 239, 0.96); box-shadow: 0 8px 24px rgba(53, 27, 23, 0.08); }
+.header nav { display: flex; align-items: center; justify-content: space-between; height: 100%; gap: 1rem; }
+.brand { display: flex; align-items: center; gap: 0.65rem; font-weight: 800; line-height: 1.12; letter-spacing: -0.02em; }
+.brand img { width: 42px; height: auto; }
+.menu, .menu > ul { display: flex; align-items: center; gap: 1.35rem; }
+.menu a, .dropdown-toggle { font-weight: 600; font-size: 0.95rem; padding-block: 0.55rem; }
+.menu > ul a { position: relative; }
+.menu > ul a::after {
+  content: ""; position: absolute; left: 0; bottom: 0.25rem; width: 100%; height: 2px;
+  background: var(--orange); transform: scaleX(0); transform-origin: left; transition: transform 0.25s ease;
 }
-
-.header nav {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    height: 100%
-}
-
-.brand {
-    display: flex;
-    align-items: center;
-    gap: .6rem;
-    font-weight: 800;
-    line-height: 1.15
-}
-
-.menu,
-.menu>ul {
-    display: flex;
-    align-items: center;
-    gap: 1.6rem
-}
-
-.menu a,
-.dropdown-toggle {
-    font-weight: 600;
-    padding-block: .6rem
-}
-
-.menu>ul a:hover,
-.menu a[aria-current] {
-    text-decoration: underline 3px var(--orange);
-    text-underline-offset: .45em
-}
-
-.dropdown {
-    position: relative
-}
-
-.dropdown-toggle::after {
-    content: " ▾"
-}
-
+.menu > ul a:hover::after, .menu a[aria-current]::after { transform: scaleX(1); }
+.dropdown { position: relative; }
+.dropdown-toggle::after { content: " ▾"; font-size: 0.75em; }
 .dropdown-menu {
-    position: absolute;
-    top: 100%;
-    min-width: 13rem;
-    background: #fff;
-    border: 2px solid var(--ink);
-    border-radius: 1rem;
-    padding: .5rem 1rem;
-    display: none
+  position: absolute; top: calc(100% - 0.2rem); min-width: 13.5rem;
+  background: var(--white); border: 1.5px solid var(--line); border-radius: 0.85rem;
+  padding: 0.45rem 0.9rem; display: none; box-shadow: var(--shadow);
 }
-
-.dropdown.show .dropdown-menu {
-    display: block
-}
+.dropdown.show .dropdown-menu { display: block; }
+.dropdown-menu a { display: block; }
 
 .btn {
-    display: inline-block;
-    background: var(--red);
-    color: #fff;
-    border: 2px solid var(--red);
-    padding: .75rem 1.5rem;
-    border-radius: 2rem;
-    font-weight: 600;
-    transition: transform .2s
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.85rem; background: var(--red); color: #fff;
+  border: 2px solid var(--red); padding: 0.7rem 1.35rem; border-radius: 999px;
+  font-weight: 700; transition: transform 0.2s ease, background 0.2s ease;
 }
-
-.btn:hover {
-    transform: translateY(-3px)
-}
-
-.ghost {
-    background: transparent;
-    color: inherit;
-    border-color: currentColor
-}
-
-.actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: .75rem
-}
-
-.note {
-    font-size: .9rem;
-    border-left: 4px solid var(--coral);
-    padding-left: .8rem;
-    margin-block: 1rem 1.5rem
-}
-
-.burger {
-    display: none;
-    min-height: 44px;
-    font-weight: 600
-}
-
-summary {
-    cursor: pointer;
-    font-weight: 600;
-    text-decoration: underline;
-    padding-block: .4rem
-}
+.btn:hover { transform: translateY(-2px); background: #b23428; }
+.ghost { background: transparent; color: inherit; border-color: currentColor; }
+.ghost:hover { background: rgba(255, 255, 255, 0.18); }
+.actions { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+.note { font-size: 0.92rem; color: var(--ink-soft); border-left: 3px solid var(--coral); padding-left: 0.8rem; margin-top: 1.25rem; }
+.burger { display: none; min-height: 44px; font-weight: 700; }
+summary { cursor: pointer; font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; padding-block: 0.4rem; }
 
 .lightbox {
-    margin: auto;
-    width: min(92vw, 52rem);
-    border: 0;
-    border-radius: 1.5rem;
-    padding: 1rem;
-    background: #fff
+  margin: auto; width: min(94vw, 56rem); border: 0; border-radius: 1.1rem;
+  padding: 0.85rem 0.85rem 1rem; background: var(--cream); color: var(--ink);
 }
-
-.lightbox::backdrop {
-    background: #2b1512ee
-}
-
-.lightbox svg {
-    width: 100%;
-    height: auto;
-    max-height: 65vh
-}
-
-.lightbox button {
-    min-height: 44px;
-    padding-inline: 1rem;
-    font-weight: 600
-}
+.lightbox::backdrop { background: rgba(53, 27, 23, 0.88); }
+.lightbox img { width: 100%; height: auto; max-height: 68vh; object-fit: contain; border-radius: 0.6rem; margin-inline: auto; }
+.lightbox p { font-weight: 600; margin-block: 0.7rem 0.4rem; }
+.lightbox .lb-nav { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.lightbox button { min-height: 44px; padding-inline: 1rem; font-weight: 700; border-radius: 999px; border: 1.5px solid var(--ink); }
+.lightbox [data-close] { margin-left: auto; }

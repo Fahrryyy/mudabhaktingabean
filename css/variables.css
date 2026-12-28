@@ -1,11 +1,17 @@
 :root {
-  --red: #c63d2f;
-  --coral: #e25e3e;
-  --orange: #ff9b50;
-  --yellow: #ffbb5c;
-  --white: #fff;
-  --ink: #2b1512;
+  --red: #C63D2F;
+  --coral: #E25E3E;
+  --orange: #FF9B50;
+  --yellow: #FFBB5C;
+  --cream: #FFF8EF;
+  --paper: #FFF3E4;
+  --white: #FFFFFF;
+  --ink: #351B17;
+  --ink-soft: #5C3A34;
+  --line: #F0D8C4;
   --font: "Plus Jakarta Sans", system-ui, sans-serif;
-  --space: clamp(3.5rem, 8vw, 7rem);
-  --radius: 0.5rem;
+  --space: clamp(4.25rem, 8vw, 7.5rem);
+  --radius: 0.6rem;
+  --nav: 4.5rem;
+  --shadow: 0 18px 40px rgba(53, 27, 23, 0.08);
 }

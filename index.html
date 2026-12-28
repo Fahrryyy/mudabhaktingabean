@@ -1,836 +1,242 @@
 <!doctype html>
 <html lang="id">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Muda Bhakti Ngabean: komunitas pemuda</title>
-    <meta
-      name="description"
-      content="Kegiatan, berita, dan dokumentasi komunitas pemuda Muda Bhakti Ngabean."
-    />
-    <meta property="og:title" content="Muda Bhakti Ngabean" />
-    <meta property="og:image" content="assets/images/logo/logo.webp" />
-    <link rel="icon" href="assets/images/logo/logo.webp" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="css/variables.css" />
-    <link rel="stylesheet" href="css/reset.css" />
-    <link rel="stylesheet" href="css/layout.css" />
-    <link rel="stylesheet" href="css/components.css" />
-    <link rel="stylesheet" href="css/sections.css" />
-    <link rel="stylesheet" href="css/animations.css" />
-    <link rel="stylesheet" href="css/responsive.css" />
-    <script src="js/navigation.js" defer></script>
-    <script src="js/animation.js" defer></script>
-    <script src="js/gallery.js" defer></script>
-  </head>
-  <body>
-    <svg width="0" height="0" style="position: absolute">
-      <symbol id="i-sosial" viewBox="0 0 24 24">
-        <path
-          d="M12 21C5 16 2 12 2 8a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 4-3 8-10 13Z"
-        />
-      </symbol>
-      <symbol id="i-pemuda" viewBox="0 0 24 24">
-        <path
-          d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 10c0-9 14-9 14 0M16 4a4 4 0 0 1 0 7m2 3c3 1 4 3 4 7"
-        />
-      </symbol>
-      <symbol id="i-olahraga" viewBox="0 0 24 24">
-        <path
-          d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20ZM2 12h20M5 5c5 4 5 10 0 14M19 5c-5 4-5 10 0 14"
-        />
-      </symbol>
-      <symbol id="i-seni" viewBox="0 0 24 24">
-        <path
-          d="M9 18V5l11-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm11-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"
-        />
-      </symbol>
-      <symbol id="i-didik" viewBox="0 0 24 24">
-        <path
-          d="M12 6C9 3 5 3 2 4v15c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 2Zm0 0v15"
-        />
-      </symbol>
-      <symbol id="i-alam" viewBox="0 0 24 24">
-        <path d="M4 20C4 9 11 4 21 3c0 11-6 17-17 17Zm0 0 10-10" />
-      </symbol>
-      <symbol id="i-pin" viewBox="0 0 24 24">
-        <path
-          d="M12 22s7-7 7-13a7 7 0 1 0-14 0c0 6 7 13 7 13ZM12 11a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"
-        />
-      </symbol>
-    </svg>
-    <a class="skip" href="#konten">Lewati ke konten</a>
-    <div class="topbar">
-      <div class="container">
-        <span
-          ><svg class="icon" aria-hidden="true"><use href="#i-pin" /></svg
-          >Alamat sekretariat belum diisi</span
-        ><span>Media sosial belum diisi</span>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muda Bhakti Ngabean — komunitas pemuda Dusun Ngabean</title>
+<meta name="description" content="Website komunitas pemuda Muda Bhakti Ngabean, Padukuhan Ngabean, Kalurahan Banyurejo, Kapanewon Tempel, Sleman. Kegiatan, berita, dan dokumentasi.">
+<meta property="og:title" content="Muda Bhakti Ngabean">
+<meta property="og:description" content="Komunitas pemuda Padukuhan Ngabean, Banyurejo, Tempel, Sleman.">
+<meta property="og:image" content="assets/images/hero/panorama.webp">
+<link rel="icon" href="assets/images/logo/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script src="js/data.js" defer></script>
+<script src="js/navigation.js" defer></script>
+<script src="js/animation.js" defer></script>
+<script src="js/hero.js" defer></script>
+<script src="js/gallery.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-sosial" viewBox="0 0 24 24"><path d="M12 21C5 16 2 12 2 8a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 4-3 8-10 13Z"/></symbol>
+<symbol id="i-pemuda" viewBox="0 0 24 24"><path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 10c0-9 14-9 14 0M16 4a4 4 0 0 1 0 7m2 3c3 1 4 3 4 7"/></symbol>
+<symbol id="i-olahraga" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20ZM2 12h20M5 5c5 4 5 10 0 14M19 5c-5 4-5 10 0 14"/></symbol>
+<symbol id="i-seni" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm11-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></symbol>
+<symbol id="i-didik" viewBox="0 0 24 24"><path d="M12 6C9 3 5 3 2 4v15c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 2Zm0 0v15"/></symbol>
+<symbol id="i-alam" viewBox="0 0 24 24"><path d="M4 20C4 9 11 4 21 3c0 11-6 17-17 17Zm0 0 10-10"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-7 7-13a7 7 0 1 0-14 0c0 6 7 13 7 13ZM12 11a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/></symbol>
+</svg>
+<a class="skip" href="#konten">Lewati ke konten</a>
+<div class="topbar">
+  <div class="container">
+    <span><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Padukuhan Ngabean, Banyurejo, Tempel, Sleman</span>
+    <span class="cms">Login CMS menyusul</span>
+  </div>
+</div>
+<header class="header">
+  <nav class="container" aria-label="Utama">
+    <a class="brand" href="#beranda"><img src="assets/images/logo/logo.webp" alt="Logo Karang Taruna" width="42" height="41"><span>Muda Bhakti<br>Ngabean</span></a>
+    <button type="button" class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+    <div id="menu" class="menu">
+      <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li class="dropdown">
+          <button type="button" class="dropdown-toggle" aria-expanded="false" aria-controls="sub">Profil</button>
+          <ul id="sub" class="dropdown-menu">
+            <li><a href="#profil">Tentang kami</a></li>
+            <li><a href="#sambutan">Sambutan ketua</a></li>
+            <li><a href="#program">Program</a></li>
+          </ul>
+        </li>
+        <li><a href="#kegiatan">Kegiatan</a></li>
+        <li><a href="#berita">Berita</a></li>
+        <li><a href="#galeri">Galeri</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+      <a class="btn" href="#gabung">Bergabung</a>
+    </div>
+  </nav>
+</header>
+<main id="konten">
+  <h1 class="sr-only">Muda Bhakti Ngabean, komunitas pemuda Padukuhan Ngabean</h1>
+  <section id="beranda" class="pano">
+    <div class="pano-frame">
+      <div class="pano-art">
+        <img src="assets/images/hero/panorama.webp" srcset="assets/images/hero/panorama-960.webp 960w, assets/images/hero/panorama.webp 1672w" sizes="100vw" width="1672" height="997" fetchpriority="high" alt="Ilustrasi pemuda Muda Bhakti Ngabean berkumpul, dengan kerja bakti, stan warga, lomba, bendera, dan Tugu Yogyakarta">
+      </div>
+      <div class="sky-clouds" aria-hidden="true">
+        <span class="float-cloud" style="--cw:11rem;--left:4%;--top:6%;--dur:28s;--travel:64px">
+          <svg viewBox="0 0 220 90" xmlns="http://www.w3.org/2000/svg"><path fill="#fff" d="M46 70c2-22 24-36 46-28 6-18 32-26 50-12 12-14 38-12 48 6 14-6 34 2 36 18 10 2 22 14 16 26H34c-12 2-18-10-10-18 6-4 12-2 18 8 2 0 4-2 8 0z"/></svg>
+        </span>
+        <span class="float-cloud" style="--cw:8.2rem;--left:34%;--top:0;--dur:34s;--travel:-48px">
+          <svg viewBox="0 0 180 72" xmlns="http://www.w3.org/2000/svg"><path fill="#fff" d="M30 54c0-14 16-24 32-18 4-12 22-18 36-10 8-10 26-10 36 2 10-4 24 4 24 16 8 2 16 12 10 20H24c-8 0-14-8-8-14 4-4 8-2 12 4z"/></svg>
+        </span>
+        <span class="float-cloud" style="--cw:13rem;--left:58%;--top:10%;--dur:30s;--travel:42px">
+          <svg viewBox="0 0 240 96" xmlns="http://www.w3.org/2000/svg"><path fill="#fff" d="M40 74c-2-24 18-40 42-32 8-20 36-28 56-12 14-16 44-14 54 6 16-8 38 0 40 20 12 2 26 16 18 28H36c-14 2-22-12-12-20 8-6 14-2 20 10z"/></svg>
+        </span>
+        <span class="float-cloud" style="--cw:7rem;--left:84%;--top:2%;--dur:24s;--travel:-36px">
+          <svg viewBox="0 0 150 64" xmlns="http://www.w3.org/2000/svg"><path fill="#fff" d="M24 48c2-14 18-22 32-14 6-12 24-14 34-4 8-8 24-6 30 6 8 0 16 8 12 16H22c-8 2-12-4-6-10 4-2 6 0 8 6z"/></svg>
+        </span>
+      </div>
+      <p class="hero-caption">Pemuda Ngabean, berkumpul dan berbakti di kampung sendiri.</p>
+    </div>
+    <div class="wave" aria-hidden="true">
+      <svg class="w1" viewBox="0 0 1440 120" preserveAspectRatio="none"><path fill="#e7e2dc" d="M0 72c40-18 70-8 110 6 48 16 70-22 120-18 42 4 60 28 108 24 50-4 62-30 112-26 46 4 58 26 104 22 52-4 64-28 118-20 40 6 58 24 100 18 48-8 62-26 110-18 44 8 70 22 112 14 50-10 64-28 120-16 42 8 78 20 126 8V120H0Z"/><path fill="#e7e2dc" d="M1440 72c40-18 70-8 110 6 48 16 70-22 120-18 42 4 60 28 108 24 50-4 62-30 112-26 46 4 58 26 104 22 52-4 64-28 118-20 40 6 58 24 100 18 48-8 62-26 110-18 44 8 70 22 112 14 50-10 64-28 120-16 42 8 78 20 126 8V120H1440Z"/></svg>
+      <svg class="w2" viewBox="0 0 1440 120" preserveAspectRatio="none"><path fill="#f7f4f1" d="M0 78c36-22 78-6 118 8 46 16 64-20 112-14 50 6 62 30 114 22 48-8 58-26 108-18 54 8 66 28 118 18 46-8 70-24 114-12 52 14 62 30 116 18 44-10 66-26 112-14 50 12 78 22 120 8 48-16 70-8 118 6 40 12 86 18 130 4V120H0Z"/><path fill="#f7f4f1" d="M1440 78c36-22 78-6 118 8 46 16 64-20 112-14 50 6 62 30 114 22 48-8 58-26 108-18 54 8 66 28 118 18 46-8 70-24 114-12 52 14 62 30 116 18 44-10 66-26 112-14 50 12 78 22 120 8 48-16 70-8 118 6 40 12 86 18 130 4V120H1440Z"/></svg>
+      <svg class="w3" viewBox="0 0 1440 110" preserveAspectRatio="none"><path fill="#FFF8EF" d="M0 64c48-20 86 4 128 14 50 12 62-18 112-10 46 8 58 26 108 16 56-12 70-6 118 8 42 12 64 22 110 8 52-16 74-4 122 10 40 12 70 8 108-4 46-14 72 2 116 12 48 10 78-8 124 2 42 8 90 16 134 4V110H0Z"/><path fill="#FFF8EF" d="M1440 64c48-20 86 4 128 14 50 12 62-18 112-10 46 8 58 26 108 16 56-12 70-6 118 8 42 12 64 22 110 8 52-16 74-4 122 10 40 12 70 8 108-4 46-14 72 2 116 12 48 10 78-8 124 2 42 8 90 16 134 4V110H1440Z"/></svg>
+    </div>
+  </section>
+
+  <section id="sambutan" class="section welcome">
+    <div class="container split">
+      <div class="reveal">
+        <p class="kicker">Sambutan</p>
+        <h2>Dari ketua, untuk warga Ngabean</h2>
+        <p class="big">Selamat datang di rumah digital Muda Bhakti Ngabean.</p>
+        <p>Di sini warga dapat mengenal kegiatan pemuda, mengikuti kabarnya, dan ikut terlibat.</p>
+        <p class="sign"><b>Ketua Muda Bhakti Ngabean</b><span>Nama dan naskah sambutan resmi menunggu konfirmasi pengurus.</span></p>
+      </div>
+      <figure class="portrait reveal">
+        <img src="assets/images/gallery/duduk.webp" alt="Pemuda Ngabean duduk bersama di depan panggung HUT RI" loading="lazy" width="800" height="512">
+        <figcaption>Dokumentasi HUT RI ke-81, Dusun Ngabean, 2026</figcaption>
+      </figure>
+    </div>
+    <div class="container"><p class="portrait-note">Foto ketua belum tersedia di aset. Gambar di atas dokumentasi kegiatan, bukan potret jabatan.</p></div>
+  </section>
+
+  <section id="profil" class="section profile">
+    <div class="container split">
+      <div class="reveal">
+        <p class="kicker">Profil</p>
+        <h2>Wadah pemuda yang dekat dengan warganya</h2>
+        <p class="lead">Ruang bagi anak muda Padukuhan Ngabean untuk mencoba, belajar, dan berguna bagi sekitarnya.</p>
+        <h3>Sejarah singkat</h3>
+        <p>Cerita berdirinya organisasi sedang dihimpun bersama pengurus. Tahun berdiri dan jumlah anggota belum ditampilkan karena belum dikonfirmasi.</p>
+      </div>
+      <ol class="values reveal">
+        <li><h3>Kekeluargaan</h3><p>Menjaga hubungan antarpemuda dan warga.</p></li>
+        <li><h3>Gotong royong</h3><p>Mengerjakan kebutuhan bersama secara bersama.</p></li>
+        <li><h3>Berkembang</h3><p>Melatih keterampilan dan kepemimpinan.</p></li>
+      </ol>
+    </div>
+    <div class="container vm reveal">
+      <div><h3>Visi</h3><p class="big">Pemuda yang rukun, kreatif, dan bermanfaat bagi warga.</p></div>
+      <div>
+        <h3>Misi</h3>
+        <ul>
+          <li>Menghidupkan gotong royong.</li>
+          <li>Membuka ruang belajar dan berkarya.</li>
+          <li>Merawat budaya setempat.</li>
+        </ul>
+      </div>
+      <p class="note">Visi dan misi ini draf, bukan rumusan resmi. Statistik organisasi ditampilkan setelah datanya dikonfirmasi pengurus.</p>
+    </div>
+  </section>
+
+  <section id="program" class="section programs">
+    <div class="container">
+      <p class="kicker">Program</p>
+      <h2>Pilih tempatmu berkontribusi</h2>
+      <p class="lead">Contoh bidang kegiatan. Menunggu program kerja resmi dari pengurus.</p>
+      <div class="bento">
+        <article class="prog p0 reveal"><svg class="icon" aria-hidden="true"><use href="#i-sosial"/></svg><h3>Sosial dan kemasyarakatan</h3><p>Gotong royong, bakti sosial, dan hadir saat warga membutuhkan.</p><a href="#gabung">Tanya program sosial</a></article>
+        <article class="prog p1 reveal"><svg class="icon" aria-hidden="true"><use href="#i-pemuda"/></svg><h3>Kepemudaan</h3><p>Ruang belajar berorganisasi dan memimpin.</p><a href="#gabung">Tanya program kepemudaan</a></article>
+        <article class="prog p2 reveal"><svg class="icon" aria-hidden="true"><use href="#i-olahraga"/></svg><h3>Olahraga</h3><p>Latihan bersama dan pertandingan persahabatan.</p><a href="#gabung">Tanya program olahraga</a></article>
+        <article class="prog p3 reveal"><svg class="icon" aria-hidden="true"><use href="#i-seni"/></svg><h3>Seni dan budaya</h3><p>Panggung untuk bakat dan tradisi setempat.</p><a href="#gabung">Tanya program seni</a></article>
+        <article class="prog p4 reveal"><svg class="icon" aria-hidden="true"><use href="#i-didik"/></svg><h3>Pendidikan</h3><p>Belajar bersama dan berbagi keterampilan.</p><a href="#gabung">Tanya program pendidikan</a></article>
+        <article class="prog p5 reveal"><svg class="icon" aria-hidden="true"><use href="#i-alam"/></svg><h3>Lingkungan</h3><p>Merawat kebersihan lingkungan bersama.</p><a href="#gabung">Tanya program lingkungan</a></article>
       </div>
     </div>
-    <header class="header">
-      <nav class="container" aria-label="Utama">
-        <a class="brand" href="#beranda"
-          ><img
-            src="assets/images/logo/logo.webp"
-            alt="Logo Karang Taruna"
-            width="46"
-            height="45"
-          /><span>Muda Bhakti<br />Ngabean</span></a
-        ><button
-          type="button"
-          class="burger"
-          aria-expanded="false"
-          aria-controls="menu"
-        >
-          Menu
-        </button>
-        <div id="menu" class="menu">
-          <ul>
-            <li><a href="#beranda">Beranda</a></li>
-            <li class="dropdown">
-              <button
-                type="button"
-                class="dropdown-toggle"
-                aria-expanded="false"
-                aria-controls="sub"
-              >
-                Profil
-              </button>
-              <ul id="sub" class="dropdown-menu">
-                <li><a href="#profil">Tentang kami</a></li>
-                <li><a href="#sambutan">Sambutan ketua</a></li>
-              </ul>
-            </li>
-            <li><a href="#kegiatan">Kegiatan</a></li>
-            <li><a href="#berita">Berita</a></li>
-            <li><a href="#galeri">Galeri</a></li>
-            <li><a href="#kontak">Kontak</a></li>
-          </ul>
-          <a class="btn" href="#kontak">Ikut bergabung</a>
+  </section>
+
+  <section id="kegiatan" class="section agenda">
+    <div class="container">
+      <p class="kicker" style="color:var(--yellow)">Agenda</p>
+      <h2>Yang sedang disiapkan</h2>
+      <p class="lead">Contoh susunan agenda. Jadwal resmi belum diumumkan, jadi tanggal tidak ditampilkan sebagai angka.</p>
+      <ol data-list="agenda"></ol>
+    </div>
+  </section>
+
+  <section id="berita" class="section">
+    <div class="container">
+      <p class="kicker">Berita</p>
+      <h2>Kabar dari lapangan</h2>
+      <div class="newsgrid" data-list="news"></div>
+    </div>
+  </section>
+
+  <section id="galeri" class="section gallery">
+    <div class="container">
+      <p class="kicker">Galeri</p>
+      <h2>HUT RI ke-81 di Ngabean</h2>
+      <p class="lead">Dokumentasi peringatan HUT RI ke-81, Dusun Ngabean, 2026.</p>
+      <div class="mosaic">
+        <div class="row-g">
+          <button type="button" class="shot" style="--r:1.78" data-caption="Malam puncak HUT RI ke-81, Dusun Ngabean 2026"><img src="assets/images/gallery/malam.webp" alt="Malam puncak HUT RI ke-81 di panggung Dusun Ngabean" loading="lazy" width="1600" height="900"><span>Malam puncak</span></button>
+          <button type="button" class="shot" style="--r:1.18" data-caption="Barisan pemuda berseragam di panggung malam"><img src="assets/images/gallery/kiri.webp" alt="Barisan pemuda berseragam" loading="lazy" width="800" height="676"><span>Barisan seragam</span></button>
         </div>
-      </nav>
-    </header>
-    <main id="konten">
-      <section id="beranda" class="hero container">
-        <div>
-          <h1>Muda bergerak, berbakti bersama.</h1>
-          <p class="lead">
-            Muda Bhakti Ngabean adalah tempat anak muda berkumpul, berkarya, dan
-            berbakti untuk lingkungan sekitar.
-          </p>
-          <p class="actions">
-            <a class="btn" href="#kegiatan">Lihat kegiatan</a
-            ><a class="btn ghost" href="#profil">Kenali kami</a>
-          </p>
+        <div class="row-g">
+          <button type="button" class="shot" style="--r:1.29" data-caption="Gaya bersama di sisi kanan panggung"><img src="assets/images/gallery/kanan.webp" alt="Pemuda bergaya bersama di panggung" loading="lazy" width="800" height="622"><span>Gaya bersama</span></button>
+          <button type="button" class="shot" style="--r:1.5" data-caption="Foto bersama siang hari di depan backdrop HUT RI"><img src="assets/images/gallery/siang.webp" alt="Foto bersama siang hari HUT RI ke-81" loading="lazy" width="1200" height="800"><span>Siang hari</span></button>
         </div>
-        <svg
-          class="scene"
-          viewBox="0 0 480 520"
-          role="img"
-          aria-label="Ilustrasi pemuda berkumpul di kampung dengan umbul-umbul"
-        >
-          <defs>
-            <clipPath id="arch">
-              <path d="M20 520V240a220 220 0 0 1 440 0v280Z" />
-            </clipPath>
-          </defs>
-          <g clip-path="url(#arch)">
-            <rect width="480" height="520" fill="#FFBB5C" />
-            <circle class="sun" cx="240" cy="200" r="104" fill="#FF9B50" />
-            <path d="M10 420V330l85.0 -62 85.0 62v90Z" fill="#E25E3E" />
-            <path d="M79.0 420v-46h32v46Z" fill="#fff" />
-            <path d="M300 420V330l95.0 -62 95.0 62v90Z" fill="#C63D2F" />
-            <path d="M379.0 420v-46h32v46Z" fill="#fff" />
-            <path d="M165 420V330l75.0 -62 75.0 62v90Z" fill="#fff" />
-            <path d="M224.0 420v-46h32v46Z" fill="#fff" />
-            <path d="M0 420q240-50 480 0v100H0Z" fill="#2B1512" />
-            <g transform="translate(120 500) scale(1)" fill="#FF9B50">
-              <circle cy="-92" r="24" />
-              <path d="M-34 0v-32c0-50 68-50 68 0V0Z" />
-              <path
-                d="M26-42 60-86"
-                stroke="#FF9B50"
-                stroke-width="13"
-                stroke-linecap="round"
-              />
-            </g>
-            <g transform="translate(245 515) scale(1.18)" fill="#fff">
-              <circle cy="-92" r="24" />
-              <path d="M-34 0v-32c0-50 68-50 68 0V0Z" />
-              <path
-                d="M26-42 60-86"
-                stroke="#fff"
-                stroke-width="13"
-                stroke-linecap="round"
-              />
-            </g>
-            <g transform="translate(365 500) scale(1)" fill="#E25E3E">
-              <circle cy="-92" r="24" />
-              <path d="M-34 0v-32c0-50 68-50 68 0V0Z" />
-              <path
-                d="M26-42 60-86"
-                stroke="#E25E3E"
-                stroke-width="13"
-                stroke-linecap="round"
-              />
-            </g>
-          </g>
-          <path
-            d="M20 34Q250 112 480 34"
-            fill="none"
-            stroke="#2B1512"
-            stroke-width="2"
-          />
-          <path d="M30 37l36 4-20 34Z" fill="#C63D2F" />
-          <path d="M82 51l36 4-20 34Z" fill="#FF9B50" />
-          <path d="M134 62l36 4-20 34Z" fill="#FFBB5C" />
-          <path d="M186 69l36 4-20 34Z" fill="#C63D2F" />
-          <path d="M238 71l36 4-20 34Z" fill="#FF9B50" />
-          <path d="M290 70l36 4-20 34Z" fill="#FFBB5C" />
-          <path d="M342 66l36 4-20 34Z" fill="#C63D2F" />
-          <path d="M394 57l36 4-20 34Z" fill="#FF9B50" />
-          <path d="M446 44l36 4-20 34Z" fill="#FFBB5C" />
-        </svg>
-      </section>
-      <section id="sambutan" class="section welcome">
-        <div class="container split">
-          <figure class="portrait reveal">
-            <div class="flower">
-              <svg class="icon" aria-hidden="true">
-                <use href="#i-pemuda" />
-              </svg>
-            </div>
-            <figcaption>
-              <b>Nama ketua belum diisi</b>Ketua Muda Bhakti Ngabean
-            </figcaption>
-          </figure>
-          <div class="reveal">
-            <h2>Sambutan ketua</h2>
-            <blockquote>
-              “Organisasi ini milik kita. Datang, ikut bekerja, dan tumbuh
-              bersama.”
-            </blockquote>
-            <p>
-              Selamat datang di rumah digital kami. Lewat halaman ini, warga
-              dapat mengenal kegiatan pemuda, memberi masukan, dan ikut
-              terlibat.
-            </p>
-            <p class="note">Contoh teks, menunggu sambutan resmi dari ketua.</p>
-          </div>
-        </div>
-      </section>
-      <section id="profil" class="section">
-        <div class="container split">
-          <div class="reveal">
-            <h2>Wadah pemuda yang dekat dengan warganya</h2>
-            <p class="lead">
-              Kami ingin setiap anak muda punya ruang untuk mencoba, belajar,
-              dan berguna bagi sekitarnya.
-            </p>
-            <h3>Sejarah singkat</h3>
-            <p class="note">
-              Belum tersedia. Cerita berdirinya organisasi akan diisi pengurus.
-            </p>
-            <a class="btn ghost" href="#kontak">Tanyakan selengkapnya</a>
-          </div>
-          <ul class="goals reveal">
-            <li>
-              <svg class="icon" aria-hidden="true">
-                <use href="#i-sosial" />
-              </svg>
-              <div>
-                <h3>Mempererat kekeluargaan</h3>
-                <p>Menjaga hubungan antarpemuda dan warga.</p>
-              </div>
-            </li>
-            <li>
-              <svg class="icon" aria-hidden="true"><use href="#i-didik" /></svg>
-              <div>
-                <h3>Mengembangkan diri</h3>
-                <p>Melatih keterampilan dan kepemimpinan.</p>
-              </div>
-            </li>
-            <li>
-              <svg class="icon" aria-hidden="true"><use href="#i-alam" /></svg>
-              <div>
-                <h3>Berbakti bagi lingkungan</h3>
-                <p>Ikut menyelesaikan kebutuhan kampung.</p>
-              </div>
-            </li>
-          </ul>
-        </div>
-        <dl class="container stats">
-          <div>
-            <dt>Jumlah anggota</dt>
-            <dd>Belum diisi</dd>
-          </div>
-          <div>
-            <dt>Kegiatan terlaksana</dt>
-            <dd>Belum diisi</dd>
-          </div>
-          <div>
-            <dt>Program kerja</dt>
-            <dd>Belum diisi</dd>
-          </div>
-          <div>
-            <dt>Tahun berdiri</dt>
-            <dd>Belum diisi</dd>
-          </div>
-        </dl>
-      </section>
-      <section id="program" class="section tint">
-        <div class="container">
-          <h2>Pilih tempatmu berkontribusi</h2>
-          <p class="lead">
-            Contoh bidang kegiatan, menunggu program kerja resmi.
-          </p>
-          <div class="bento">
-            <article class="prog p0 reveal">
-              <svg class="icon" aria-hidden="true">
-                <use href="#i-sosial" />
-              </svg>
-              <h3>Sosial kemasyarakatan</h3>
-              <p>
-                Gotong royong, bakti sosial, dan hadir saat warga membutuhkan.
-              </p>
-              <a href="#kontak">Tanya program sosial kemasyarakatan</a>
-            </article>
-            <article class="prog p1 reveal">
-              <svg class="icon" aria-hidden="true">
-                <use href="#i-pemuda" />
-              </svg>
-              <h3>Kepemudaan</h3>
-              <p>Ruang belajar berorganisasi dan memimpin.</p>
-              <a href="#kontak">Tanya program kepemudaan</a>
-            </article>
-            <article class="prog p2 reveal">
-              <svg class="icon" aria-hidden="true">
-                <use href="#i-olahraga" />
-              </svg>
-              <h3>Olahraga</h3>
-              <p>Latihan bersama dan pertandingan persahabatan.</p>
-              <a href="#kontak">Tanya program olahraga</a>
-            </article>
-            <article class="prog p3 reveal">
-              <svg class="icon" aria-hidden="true"><use href="#i-seni" /></svg>
-              <h3>Seni dan budaya</h3>
-              <p>Panggung untuk bakat dan tradisi setempat.</p>
-              <a href="#kontak">Tanya program seni dan budaya</a>
-            </article>
-            <article class="prog p4 reveal">
-              <svg class="icon" aria-hidden="true"><use href="#i-didik" /></svg>
-              <h3>Pendidikan</h3>
-              <p>Belajar bersama dan berbagi keterampilan.</p>
-              <a href="#kontak">Tanya program pendidikan</a>
-            </article>
-            <article class="prog p5 reveal">
-              <svg class="icon" aria-hidden="true"><use href="#i-alam" /></svg>
-              <h3>Lingkungan</h3>
-              <p>Merawat kebersihan dan ruang hijau kampung.</p>
-              <a href="#kontak">Tanya program lingkungan</a>
-            </article>
-          </div>
-        </div>
-      </section>
-      <section id="kegiatan" class="section agenda">
-        <div class="container">
-          <h2>Agenda berikutnya</h2>
-          <p>Contoh susunan agenda. Jadwal resmi belum diumumkan.</p>
-          <ol>
-            <li class="ticket reveal">
-              <div class="date"><b>??</b>Tanggal menyusul</div>
-              <div>
-                <h3>Kerja bakti lingkungan</h3>
-                <p>Membersihkan lingkungan bersama warga.</p>
-                <p class="loc">
-                  <svg class="icon" aria-hidden="true">
-                    <use href="#i-pin" /></svg
-                  >Lokasi belum ditentukan
-                </p>
-                <details>
-                  <summary>Lihat detail</summary>
-                  <p>
-                    Contoh agenda. Waktu, tempat, dan narahubung akan diisi
-                    pengurus.
-                  </p>
-                </details>
-              </div>
-              <svg
-                viewBox="0 0 400 300"
-                preserveAspectRatio="xMidYMid slice"
-                role="img"
-                aria-label="Ilustrasi pengganti foto: alam"
-              >
-                <rect width="400" height="300" fill="#FF9B50" />
-                <circle cx="310" cy="80" r="55" fill="#FFBB5C" />
-                <path
-                  d="M0 230q90-90 180-20t220-40v130H0Z"
-                  fill="#2B1512"
-                  opacity=".85"
-                />
-                <use
-                  href="#i-alam"
-                  x="140"
-                  y="70"
-                  width="120"
-                  height="120"
-                  fill="none"
-                  stroke="#fff"
-                  stroke-width="1.2"
-                />
-              </svg>
-            </li>
-            <li class="ticket reveal">
-              <div class="date"><b>??</b>Tanggal menyusul</div>
-              <div>
-                <h3>Olahraga bersama</h3>
-                <p>Latihan santai untuk semua pemuda.</p>
-                <p class="loc">
-                  <svg class="icon" aria-hidden="true">
-                    <use href="#i-pin" /></svg
-                  >Lokasi belum ditentukan
-                </p>
-                <details>
-                  <summary>Lihat detail</summary>
-                  <p>
-                    Contoh agenda. Waktu, tempat, dan narahubung akan diisi
-                    pengurus.
-                  </p>
-                </details>
-              </div>
-              <svg
-                viewBox="0 0 400 300"
-                preserveAspectRatio="xMidYMid slice"
-                role="img"
-                aria-label="Ilustrasi pengganti foto: olahraga"
-              >
-                <rect width="400" height="300" fill="#E25E3E" />
-                <circle cx="310" cy="80" r="55" fill="#FFBB5C" />
-                <path
-                  d="M0 230q90-90 180-20t220-40v130H0Z"
-                  fill="#2B1512"
-                  opacity=".85"
-                />
-                <use
-                  href="#i-olahraga"
-                  x="140"
-                  y="70"
-                  width="120"
-                  height="120"
-                  fill="none"
-                  stroke="#fff"
-                  stroke-width="1.2"
-                />
-              </svg>
-            </li>
-            <li class="ticket reveal">
-              <div class="date"><b>??</b>Tanggal menyusul</div>
-              <div>
-                <h3>Rembuk pemuda</h3>
-                <p>Menyusun rencana kegiatan bersama.</p>
-                <p class="loc">
-                  <svg class="icon" aria-hidden="true">
-                    <use href="#i-pin" /></svg
-                  >Lokasi belum ditentukan
-                </p>
-                <details>
-                  <summary>Lihat detail</summary>
-                  <p>
-                    Contoh agenda. Waktu, tempat, dan narahubung akan diisi
-                    pengurus.
-                  </p>
-                </details>
-              </div>
-              <svg
-                viewBox="0 0 400 300"
-                preserveAspectRatio="xMidYMid slice"
-                role="img"
-                aria-label="Ilustrasi pengganti foto: pemuda"
-              >
-                <rect width="400" height="300" fill="#FFBB5C" />
-                <circle cx="310" cy="80" r="55" fill="#FFBB5C" />
-                <path
-                  d="M0 230q90-90 180-20t220-40v130H0Z"
-                  fill="#2B1512"
-                  opacity=".85"
-                />
-                <use
-                  href="#i-pemuda"
-                  x="140"
-                  y="70"
-                  width="120"
-                  height="120"
-                  fill="none"
-                  stroke="#fff"
-                  stroke-width="1.2"
-                />
-              </svg>
-            </li>
-          </ol>
-        </div>
-      </section>
-      <section id="berita" class="section">
-        <div class="container">
-          <h2>Kabar terbaru</h2>
-          <div class="newsgrid">
-            <article class="news lead-news reveal">
-              <svg
-                viewBox="0 0 400 300"
-                preserveAspectRatio="xMidYMid slice"
-                role="img"
-                aria-label="Ilustrasi pengganti foto: seni"
-              >
-                <rect width="400" height="300" fill="#C63D2F" />
-                <circle cx="310" cy="80" r="55" fill="#fff" />
-                <path
-                  d="M0 230q90-90 180-20t220-40v130H0Z"
-                  fill="#2B1512"
-                  opacity=".85"
-                />
-                <use
-                  href="#i-seni"
-                  x="140"
-                  y="70"
-                  width="120"
-                  height="120"
-                  fill="none"
-                  stroke="#fff"
-                  stroke-width="1.2"
-                />
-              </svg>
-              <div>
-                <p class="meta">Contoh liputan, tanggal menyusul</p>
-                <h3>Menyiapkan panggung seni warga</h3>
-                <p>
-                  Cerita persiapan, latihan, dan kerja bareng di balik sebuah
-                  acara.
-                </p>
-                <details>
-                  <summary>Baca selengkapnya</summary>
-                  <p>
-                    Ini contoh tulisan. Isi berita resmi akan ditambahkan oleh
-                    pengurus.
-                  </p>
-                </details>
-              </div>
-            </article>
-            <div>
-              <article class="news row reveal">
-                <svg
-                  viewBox="0 0 400 300"
-                  preserveAspectRatio="xMidYMid slice"
-                  role="img"
-                  aria-label="Ilustrasi pengganti foto: alam"
-                >
-                  <rect width="400" height="300" fill="#FF9B50" />
-                  <circle cx="310" cy="80" r="55" fill="#fff" />
-                  <path
-                    d="M0 230q90-90 180-20t220-40v130H0Z"
-                    fill="#2B1512"
-                    opacity=".85"
-                  />
-                  <use
-                    href="#i-alam"
-                    x="140"
-                    y="70"
-                    width="120"
-                    height="120"
-                    fill="none"
-                    stroke="#fff"
-                    stroke-width="1.2"
-                  />
-                </svg>
-                <div>
-                  <p class="meta">Contoh kabar, tanggal menyusul</p>
-                  <h3>Jumat bersih bersama</h3>
-                  <p>Catatan singkat kegiatan lingkungan.</p>
-                  <details>
-                    <summary>Baca selengkapnya</summary>
-                    <p>
-                      Ini contoh tulisan. Isi berita resmi akan ditambahkan oleh
-                      pengurus.
-                    </p>
-                  </details>
-                </div>
-              </article>
-              <article class="news row reveal">
-                <svg
-                  viewBox="0 0 400 300"
-                  preserveAspectRatio="xMidYMid slice"
-                  role="img"
-                  aria-label="Ilustrasi pengganti foto: didik"
-                >
-                  <rect width="400" height="300" fill="#FFBB5C" />
-                  <circle cx="310" cy="80" r="55" fill="#fff" />
-                  <path
-                    d="M0 230q90-90 180-20t220-40v130H0Z"
-                    fill="#2B1512"
-                    opacity=".85"
-                  />
-                  <use
-                    href="#i-didik"
-                    x="140"
-                    y="70"
-                    width="120"
-                    height="120"
-                    fill="none"
-                    stroke="#fff"
-                    stroke-width="1.2"
-                  />
-                </svg>
-                <div>
-                  <p class="meta">Contoh pengumuman, tanggal menyusul</p>
-                  <h3>Kelas belajar pemuda</h3>
-                  <p>Informasi pendaftaran dan materi.</p>
-                  <details>
-                    <summary>Baca selengkapnya</summary>
-                    <p>
-                      Ini contoh tulisan. Isi berita resmi akan ditambahkan oleh
-                      pengurus.
-                    </p>
-                  </details>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section id="galeri" class="section">
-        <div class="container">
-          <h2>Galeri dokumentasi</h2>
-          <p class="lead">Ilustrasi ini akan diganti foto kegiatan asli.</p>
-          <div class="mosaic">
-            <button
-              type="button"
-              class="shot"
-              data-caption="Placeholder foto: Sosial kemasyarakatan"
-            >
-              <svg
-                viewBox="0 0 400 300"
-                preserveAspectRatio="xMidYMid slice"
-                role="img"
-                aria-label="Ilustrasi pengganti foto: sosial"
-              >
-                <rect width="400" height="300" fill="#C63D2F" />
-                <circle cx="310" cy="80" r="55" fill="#FF9B50" />
-                <path
-                  d="M0 230q90-90 180-20t220-40v130H0Z"
-                  fill="#2B1512"
-                  opacity=".85"
-                />
-                <use
-                  href="#i-sosial"
-                  x="140"
-                  y="70"
-                  width="120"
-                  height="120"
-                  fill="none"
-                  stroke="#fff"
-                  stroke-width="1.2"
-                /></svg
-              ><span>Sosial kemasyarakatan</span></button
-            ><button
-              type="button"
-              class="shot"
-              data-caption="Placeholder foto: Kepemudaan"
-            >
-              <svg
-                viewBox="0 0 400 300"
-                preserveAspectRatio="xMidYMid slice"
-                role="img"
-                aria-label="Ilustrasi pengganti foto: pemuda"
-              >
-                <rect width="400" height="300" fill="#FF9B50" />
-                <circle cx="310" cy="80" r="55" fill="#E25E3E" />
-                <path
-                  d="M0 230q90-90 180-20t220-40v130H0Z"
-                  fill="#2B1512"
-                  opacity=".85"
-                />
-                <use
-                  href="#i-pemuda"
-                  x="140"
-                  y="70"
-                  width="120"
-                  height="120"
-                  fill="none"
-                  stroke="#fff"
-                  stroke-width="1.2"
-                /></svg
-              ><span>Kepemudaan</span></button
-            ><button
-              type="button"
-              class="shot"
-              data-caption="Placeholder foto: Olahraga"
-            >
-              <svg
-                viewBox="0 0 400 300"
-                preserveAspectRatio="xMidYMid slice"
-                role="img"
-                aria-label="Ilustrasi pengganti foto: olahraga"
-              >
-                <rect width="400" height="300" fill="#E25E3E" />
-                <circle cx="310" cy="80" r="55" fill="#FFBB5C" />
-                <path
-                  d="M0 230q90-90 180-20t220-40v130H0Z"
-                  fill="#2B1512"
-                  opacity=".85"
-                />
-                <use
-                  href="#i-olahraga"
-                  x="140"
-                  y="70"
-                  width="120"
-                  height="120"
-                  fill="none"
-                  stroke="#fff"
-                  stroke-width="1.2"
-                /></svg
-              ><span>Olahraga</span></button
-            ><button
-              type="button"
-              class="shot"
-              data-caption="Placeholder foto: Seni dan budaya"
-            >
-              <svg
-                viewBox="0 0 400 300"
-                preserveAspectRatio="xMidYMid slice"
-                role="img"
-                aria-label="Ilustrasi pengganti foto: seni"
-              >
-                <rect width="400" height="300" fill="#FFBB5C" />
-                <circle cx="310" cy="80" r="55" fill="#C63D2F" />
-                <path
-                  d="M0 230q90-90 180-20t220-40v130H0Z"
-                  fill="#2B1512"
-                  opacity=".85"
-                />
-                <use
-                  href="#i-seni"
-                  x="140"
-                  y="70"
-                  width="120"
-                  height="120"
-                  fill="none"
-                  stroke="#fff"
-                  stroke-width="1.2"
-                /></svg
-              ><span>Seni dan budaya</span></button
-            ><button
-              type="button"
-              class="shot"
-              data-caption="Placeholder foto: Pendidikan"
-            >
-              <svg
-                viewBox="0 0 400 300"
-                preserveAspectRatio="xMidYMid slice"
-                role="img"
-                aria-label="Ilustrasi pengganti foto: didik"
-              >
-                <rect width="400" height="300" fill="#C63D2F" />
-                <circle cx="310" cy="80" r="55" fill="#FF9B50" />
-                <path
-                  d="M0 230q90-90 180-20t220-40v130H0Z"
-                  fill="#2B1512"
-                  opacity=".85"
-                />
-                <use
-                  href="#i-didik"
-                  x="140"
-                  y="70"
-                  width="120"
-                  height="120"
-                  fill="none"
-                  stroke="#fff"
-                  stroke-width="1.2"
-                /></svg
-              ><span>Pendidikan</span></button
-            ><button
-              type="button"
-              class="shot"
-              data-caption="Placeholder foto: Lingkungan"
-            >
-              <svg
-                viewBox="0 0 400 300"
-                preserveAspectRatio="xMidYMid slice"
-                role="img"
-                aria-label="Ilustrasi pengganti foto: alam"
-              >
-                <rect width="400" height="300" fill="#FF9B50" />
-                <circle cx="310" cy="80" r="55" fill="#E25E3E" />
-                <path
-                  d="M0 230q90-90 180-20t220-40v130H0Z"
-                  fill="#2B1512"
-                  opacity=".85"
-                />
-                <use
-                  href="#i-alam"
-                  x="140"
-                  y="70"
-                  width="120"
-                  height="120"
-                  fill="none"
-                  stroke="#fff"
-                  stroke-width="1.2"
-                /></svg
-              ><span>Lingkungan</span>
-            </button>
-          </div>
-        </div>
-      </section>
-      <section class="cta">
-        <div class="container">
-          <h2>Punya waktu, ide, atau tenaga? Ayo bergabung.</h2>
-          <p>Pemuda, warga, dan mitra dipersilakan menyapa kami.</p>
-          <p class="actions">
-            <a class="btn" href="#kontak">Hubungi kami</a
-            ><a class="btn ghost" href="#kontak">Ikuti media sosial</a>
-          </p>
-        </div>
-      </section>
-    </main>
-    <footer id="kontak" class="footer">
-      <div class="container">
-        <div>
-          <img
-            src="assets/images/logo/logo.webp"
-            alt=""
-            width="80"
-            height="78"
-          />
-          <h2>Muda Bhakti Ngabean</h2>
-          <p>Komunitas pemuda yang berkarya dan berbakti bersama warga.</p>
-        </div>
-        <div>
-          <h3>Jelajahi</h3>
-          <ul>
-            <li><a href="#profil">Profil</a></li>
-            <li><a href="#kegiatan">Kegiatan</a></li>
-            <li><a href="#berita">Berita</a></li>
-            <li><a href="#galeri">Galeri</a></li>
-            <li><a href="#kontak">Kontak</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3>Kontak</h3>
-          <p>
-            Alamat: belum diisi<br />WhatsApp: belum diisi<br />Email: belum
-            diisi<br />Instagram: belum diisi
-          </p>
-        </div>
-        <p class="copy">© 2026 Muda Bhakti Ngabean</p>
       </div>
-    </footer>
-    <dialog class="lightbox" aria-label="Penampil foto">
-      <div class="stage"></div>
-      <p aria-live="polite"></p>
-      <button data-step="-1">Sebelumnya</button
-      ><button data-step="1">Berikutnya</button
-      ><button data-close>Tutup</button>
-    </dialog>
-  </body>
+    </div>
+  </section>
+
+  <section id="gabung" class="cta">
+    <div class="container">
+      <h2>Punya waktu, ide, atau tenaga? Ayo ikut.</h2>
+      <div>
+        <p>Pemuda, warga, dan mitra dipersilakan menyapa dan hadir di kegiatan berikutnya.</p>
+        <p class="actions"><a class="btn" href="#kontak">Hubungi kami</a><a class="btn ghost" href="#kegiatan">Lihat agenda</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer id="kontak" class="footer">
+  <div class="container">
+    <div>
+      <img src="assets/images/logo/logo.webp" alt="" width="64" height="62">
+      <h2>Muda Bhakti Ngabean</h2>
+      <p>Komunitas pemuda Padukuhan Ngabean, Kalurahan Banyurejo, Kapanewon Tempel, Kabupaten Sleman, Daerah Istimewa Yogyakarta.</p>
+    </div>
+    <div>
+      <h3>Jelajahi</h3>
+      <ul>
+        <li><a href="#profil">Profil</a></li>
+        <li><a href="#kegiatan">Kegiatan</a></li>
+        <li><a href="#berita">Berita</a></li>
+        <li><a href="#galeri">Galeri</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Kontak</h3>
+      <p>Padukuhan Ngabean, Banyurejo, Tempel, Sleman.</p>
+      <p>Nomor, surel, dan akun media sosial resmi belum dicantumkan. Menunggu data pengurus.</p>
+    </div>
+    <p class="copy">© 2026 Muda Bhakti Ngabean</p>
+  </div>
+</footer>
+<dialog class="lightbox" aria-label="Penampil foto">
+  <div class="stage"></div>
+  <p aria-live="polite"></p>
+  <div class="lb-nav">
+    <button type="button" data-step="-1">Sebelumnya</button>
+    <button type="button" data-step="1">Berikutnya</button>
+    <button type="button" data-close>Tutup</button>
+  </div>
+</dialog>
+</body>
 </html>

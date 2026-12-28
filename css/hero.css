@@ -1,0 +1,102 @@
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+.pano {
+  --x: 0; --y: 0;
+  position: relative;
+  background: #8ec6ea;
+  overflow: hidden;
+  margin-top: calc(var(--nav) * -1);
+  padding-top: var(--nav);
+}
+.pano-frame {
+  position: relative;
+  height: clamp(32rem, 78vh, 46rem);
+  overflow: hidden;
+}
+.pano-art {
+  position: absolute;
+  inset: -2% -2% 4%;
+}
+.pano-art > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 42%;
+  transform: translate(calc(var(--x) * -8px), calc(var(--y) * -5px)) scale(1.03);
+  animation: hero-in 1.1s ease-out both;
+}
+@keyframes hero-in { from { opacity: 0; transform: scale(1.06); } }
+
+.sky-clouds { position: absolute; inset: 8% 0 auto; height: 28%; pointer-events: none; z-index: 2; }
+.float-cloud {
+  position: absolute;
+  display: block;
+  width: var(--cw);
+  height: auto;
+  left: var(--left);
+  top: var(--top);
+  opacity: 0.92;
+  animation: drift var(--dur) linear infinite;
+  will-change: transform;
+}
+.float-cloud svg { width: 100%; height: auto; display: block; filter: drop-shadow(0 6px 8px rgba(53, 27, 23, 0.06)); }
+@keyframes drift {
+  from { transform: translateX(0); }
+  to { transform: translateX(var(--travel)); }
+}
+
+.hero-caption {
+  position: absolute;
+  left: max(1.25rem, calc((100% - 74rem) / 2));
+  bottom: clamp(6.2rem, 16vh, 9.2rem);
+  z-index: 4;
+  max-width: 16rem;
+  margin: 0;
+  color: var(--ink);
+  background: rgba(255, 248, 239, 0.92);
+  padding: 0.7rem 0.9rem;
+  border-radius: 0.35rem 1.4rem 0.35rem 0.35rem;
+  font-weight: 700;
+  font-size: 1.05rem;
+  line-height: 1.4;
+  box-shadow: 0 8px 20px rgba(53, 27, 23, 0.08);
+}
+
+.wave {
+  position: absolute;
+  left: 0; right: 0; bottom: -1px;
+  height: clamp(4.5rem, 11vw, 7.5rem);
+  pointer-events: none;
+  z-index: 3;
+  overflow: hidden;
+}
+.wave svg { position: absolute; left: 0; bottom: 0; width: 200%; height: 115%; display: block; }
+.wave .w1 { animation: wave-slide 28s linear infinite; opacity: 0.9; }
+.wave .w2 { animation: wave-slide 22s linear infinite reverse; }
+.wave .w3 { animation: wave-slide 26s linear infinite; }
+@keyframes wave-slide { to { transform: translateX(-50%); } }
+
+@media (min-width: 1100px) {
+  .header:not(.solid) { background: rgba(255, 248, 239, 0.55); }
+  .pano-art { inset: -4% -1% 2%; }
+  .pano-art > img { object-position: 50% 34%; }
+}
+@media (max-width: 1099px) {
+  .pano-frame { height: clamp(26rem, 72vh, 38rem); }
+  .pano-art { inset: 0 -6% 6%; }
+  .pano-art > img { object-position: 56% 42%; }
+  .hero-caption { max-width: 14rem; bottom: 6rem; font-size: 0.98rem; }
+  .sky-clouds { height: 22%; }
+  .float-cloud:nth-child(3) { display: none; }
+}
+@media (max-width: 640px) {
+  .pano-frame { height: 28rem; }
+  .pano-art { inset: 2% -22% 8%; }
+  .pano-art > img { object-position: 60% 38%; }
+  .hero-caption { left: 0.9rem; right: auto; max-width: 12.5rem; bottom: 4.6rem; font-size: 0.92rem; }
+  .float-cloud:nth-child(n+3) { display: none; }
+  .wave { height: 3.6rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .float-cloud, .wave svg, .pano-art > img { animation: none; }
+}
