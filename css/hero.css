@@ -1,102 +1,349 @@
-.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+/* =========================================================
+   HERO — IMAGE-ONLY ILLUSTRATED COMMUNITY SHOWCASE
+   Strict rules: no headline, no slogan, no CTA, no text card
+   overlaying the main Muda Bhakti Ngabean illustration.
+   ========================================================= */
 
 .pano {
-  --x: 0; --y: 0;
+  --x: 0;
+  --y: 0;
   position: relative;
-  background: #8ec6ea;
+  width: 100%;
+  background: var(--cream);
   overflow: hidden;
-  margin-top: calc(var(--nav) * -1);
-  padding-top: var(--nav);
+  isolation: isolate;
 }
+
+/* On desktop, hero rises neatly under the translucent sticky navbar */
+@media (min-width: 1024px) {
+  .pano {
+    margin-top: calc(var(--nav) * -1);
+  }
+}
+
 .pano-frame {
   position: relative;
-  height: clamp(32rem, 78vh, 46rem);
+  width: 100%;
+  /* Keeps youth centered, Tugu clear below navbar, and bottom mirrored strip under the cloud wave */
+  aspect-ratio: 16 / 8.8;
+  min-height: 31rem;
+  max-height: 49rem;
   overflow: hidden;
+  background: var(--cream);
 }
+
 .pano-art {
   position: absolute;
-  inset: -2% -2% 4%;
+  inset: -14px -14px 0;
+  z-index: 1;
 }
+
 .pano-art > img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 50% 42%;
-  transform: translate(calc(var(--x) * -8px), calc(var(--y) * -5px)) scale(1.03);
-  animation: hero-in 1.1s ease-out both;
+  object-position: 50% 96%;
+  transform: translate3d(calc(var(--x) * -10px), calc(var(--y) * -6px), 0) scale(1.015);
+  transition: transform 0.25s ease-out;
+  animation: hero-enter 1.05s var(--ease-out) both;
+  will-change: transform, opacity;
 }
-@keyframes hero-in { from { opacity: 0; transform: scale(1.06); } }
 
-.sky-clouds { position: absolute; inset: 8% 0 auto; height: 28%; pointer-events: none; z-index: 2; }
+@keyframes hero-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0) scale(1.045);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(calc(var(--x) * -10px), calc(var(--y) * -6px), 0) scale(1.015);
+  }
+}
+
+/* =========================================================
+   ATMOSPHERIC FLOATING SVG CLOUDS
+   Strictly inside open sky zone above youth & below/around spire.
+   Negative animation-delay keeps clouds immediately visible on load.
+   ========================================================= */
+
+.sky-clouds {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 44%;
+  pointer-events: none;
+  z-index: 2;
+  overflow: hidden;
+}
+
 .float-cloud {
   position: absolute;
-  display: block;
-  width: var(--cw);
-  height: auto;
-  left: var(--left);
-  top: var(--top);
-  opacity: 0.92;
-  animation: drift var(--dur) linear infinite;
+  left: 0;
+  top: var(--ctop, 10%);
+  width: var(--cw, 12rem);
+  opacity: var(--cop, 0.9);
+  transform: translate3d(-25vw, 0, 0);
+  animation: cloud-drift var(--cdur, 70s) linear var(--cdel, 0s) infinite;
   will-change: transform;
 }
-.float-cloud svg { width: 100%; height: auto; display: block; filter: drop-shadow(0 6px 8px rgba(53, 27, 23, 0.06)); }
-@keyframes drift {
-  from { transform: translateX(0); }
-  to { transform: translateX(var(--travel)); }
+
+.float-cloud svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 8px 14px rgba(53, 27, 23, 0.08));
 }
 
-.hero-caption {
-  position: absolute;
-  left: max(1.25rem, calc((100% - 74rem) / 2));
-  bottom: clamp(6.2rem, 16vh, 9.2rem);
-  z-index: 4;
-  max-width: 16rem;
-  margin: 0;
-  color: var(--ink);
-  background: rgba(255, 248, 239, 0.92);
-  padding: 0.7rem 0.9rem;
-  border-radius: 0.35rem 1.4rem 0.35rem 0.35rem;
-  font-weight: 700;
-  font-size: 1.05rem;
-  line-height: 1.4;
-  box-shadow: 0 8px 20px rgba(53, 27, 23, 0.08);
+/* Slight organic scale differences create atmospheric depth */
+.cloud-1 {
+  --cw: clamp(9.5rem, 14.5vw, 14.5rem);
+  --ctop: 32%;
+  --cop: 0.88;
+  --cdur: 66s;
+  --cdel: -14s;
 }
+
+.cloud-2 {
+  --cw: clamp(7.2rem, 11vw, 11rem);
+  --ctop: 48%;
+  --cop: 0.82;
+  --cdur: 54s;
+  --cdel: -28s;
+}
+
+.cloud-3 {
+  --cw: clamp(10.5rem, 15.5vw, 15.8rem);
+  --ctop: 26%;
+  --cop: 0.84;
+  --cdur: 84s;
+  --cdel: -48s;
+}
+
+.cloud-4 {
+  --cw: clamp(6.5rem, 9.8vw, 9.6rem);
+  --ctop: 40%;
+  --cop: 0.78;
+  --cdur: 60s;
+  --cdel: -8s;
+}
+
+.cloud-5 {
+  --cw: clamp(8rem, 12vw, 12rem);
+  --ctop: 56%;
+  --cop: 0.68;
+  --cdur: 76s;
+  --cdel: -52s;
+}
+
+@keyframes cloud-drift {
+  0% {
+    transform: translate3d(-24vw, 0, 0);
+  }
+  50% {
+    transform: translate3d(44vw, -4px, 0);
+  }
+  100% {
+    transform: translate3d(112vw, 0, 0);
+  }
+}
+
+/* Gentle scrim strictly along top edge on desktop so navbar stays effortless to read */
+@media (min-width: 1024px) {
+  .pano-frame::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: calc(var(--nav) + 2.5rem);
+    background: linear-gradient(
+      to bottom,
+      rgba(255, 248, 239, 0.34) 0%,
+      rgba(255, 248, 239, 0.08) 60%,
+      rgba(255, 248, 239, 0) 100%
+    );
+    pointer-events: none;
+    z-index: 3;
+  }
+}
+
+/* =========================================================
+   3-LAYER SEAMLESS ORGANIC CLOUD WAVE TRANSITION
+   viewBox="0 0 2880 140" tiles 2× exact 1440px organic paths.
+   Sliding translate3d(-50%, 0, 0) loops with ZERO gap or jump.
+   Layer 3 (#FFFFFF) fuses seamlessly into #sambutan.
+   ========================================================= */
 
 .wave {
   position: absolute;
-  left: 0; right: 0; bottom: -1px;
-  height: clamp(4.5rem, 11vw, 7.5rem);
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: clamp(5rem, 10.6vw, 8.2rem);
   pointer-events: none;
-  z-index: 3;
+  z-index: 4;
   overflow: hidden;
 }
-.wave svg { position: absolute; left: 0; bottom: 0; width: 200%; height: 115%; display: block; }
-.wave .w1 { animation: wave-slide 28s linear infinite; opacity: 0.9; }
-.wave .w2 { animation: wave-slide 22s linear infinite reverse; }
-.wave .w3 { animation: wave-slide 26s linear infinite; }
-@keyframes wave-slide { to { transform: translateX(-50%); } }
 
-@media (min-width: 1100px) {
-  .header:not(.solid) { background: rgba(255, 248, 239, 0.55); }
-  .pano-art { inset: -4% -1% 2%; }
-  .pano-art > img { object-position: 50% 34%; }
+.wave svg {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 200%;
+  max-width: none;
+  height: 100%;
+  display: block;
+  shape-rendering: geometricPrecision;
+  will-change: transform;
 }
-@media (max-width: 1099px) {
-  .pano-frame { height: clamp(26rem, 72vh, 38rem); }
-  .pano-art { inset: 0 -6% 6%; }
-  .pano-art > img { object-position: 56% 42%; }
-  .hero-caption { max-width: 14rem; bottom: 6rem; font-size: 0.98rem; }
-  .sky-clouds { height: 22%; }
-  .float-cloud:nth-child(3) { display: none; }
+
+.wave .w1 {
+  opacity: 0.9;
+  animation: wave-slide 28s linear infinite;
 }
+
+.wave .w2 {
+  opacity: 0.96;
+  animation: wave-slide-rev 22s linear infinite;
+}
+
+.wave .w3 {
+  opacity: 1;
+  animation: wave-slide 26s linear infinite;
+}
+
+@keyframes wave-slide {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes wave-slide-rev {
+  from {
+    transform: translate3d(-50%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* =========================================================
+   RESPONSIVE HERO FOCAL POSITIONING
+   ========================================================= */
+
+@media (max-width: 1023px) {
+  .pano-frame {
+    aspect-ratio: auto;
+    height: clamp(23rem, 56vw, 32rem);
+    min-height: 0;
+  }
+
+  .pano-art {
+    inset: -6px -4px 0;
+  }
+
+  .pano-art > img {
+    object-position: 54% 97%;
+    transform: none;
+  }
+
+  .sky-clouds {
+    height: 36%;
+  }
+
+  .cloud-5 {
+    display: none;
+  }
+
+  .wave {
+    height: clamp(3.3rem, 8.5vw, 5.2rem);
+  }
+}
+
 @media (max-width: 640px) {
-  .pano-frame { height: 28rem; }
-  .pano-art { inset: 2% -22% 8%; }
-  .pano-art > img { object-position: 60% 38%; }
-  .hero-caption { left: 0.9rem; right: auto; max-width: 12.5rem; bottom: 4.6rem; font-size: 0.92rem; }
-  .float-cloud:nth-child(n+3) { display: none; }
-  .wave { height: 3.6rem; }
+  .pano-frame {
+    height: clamp(19.5rem, 86vw, 24.5rem);
+  }
+
+  .pano-art {
+    inset: -2px -2px 0;
+  }
+
+  /* Frames full youth group (x: 26%–85%) + Tugu Yogyakarta cleanly, hides mirrored strip behind wave */
+  .pano-art > img {
+    object-position: 56% 99%;
+    animation: hero-enter-mobile 0.85s var(--ease-out) both;
+  }
+
+  @keyframes hero-enter-mobile {
+    from {
+      opacity: 0;
+      transform: scale(1.03);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  .sky-clouds {
+    height: 34%;
+  }
+
+  .cloud-1 {
+    --cw: 7.4rem;
+    --ctop: 12%;
+    --cdur: 36s;
+    --cdel: -8s;
+  }
+
+  .cloud-2 {
+    --cw: 5.8rem;
+    --ctop: 38%;
+    --cdur: 30s;
+    --cdel: -18s;
+  }
+
+  .cloud-3 {
+    --cw: 8rem;
+    --ctop: 6%;
+    --cdur: 42s;
+    --cdel: -28s;
+  }
+
+  .cloud-4,
+  .cloud-5 {
+    display: none;
+  }
+
+  @keyframes cloud-drift {
+    0% {
+      transform: translate3d(-44vw, 0, 0);
+    }
+    50% {
+      transform: translate3d(38vw, -3px, 0);
+    }
+    100% {
+      transform: translate3d(118vw, 0, 0);
+    }
+  }
+
+  .wave {
+    height: clamp(2.65rem, 11vw, 3.6rem);
+  }
 }
+
 @media (prefers-reduced-motion: reduce) {
-  .float-cloud, .wave svg, .pano-art > img { animation: none; }
+  .float-cloud,
+  .wave svg,
+  .pano-art > img {
+    animation: none !important;
+    transition: none !important;
+  }
+  /* Keep clouds gracefully visible even without motion */
+  .cloud-1 { transform: translate3d(8vw, 0, 0); }
+  .cloud-2 { transform: translate3d(42vw, 0, 0); }
+  .cloud-3 { transform: translate3d(68vw, 0, 0); }
+  .cloud-4 { transform: translate3d(24vw, 0, 0); }
+  .cloud-5 { transform: translate3d(84vw, 0, 0); }
 }
