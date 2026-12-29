@@ -12,39 +12,49 @@
   --paper: #FFF1E0;
   --sand: #F7E9D7;
   --warm-grey: #EAE4DD;
-  --line: #EED4BE;
+  --line: #EBD4C0;
   --ink: #351B17;
-  --ink-soft: #5E3B34;
-  --ink-muted: #7C5850;
+  --ink-soft: #5B3831;
+  --ink-muted: #76524A;
 
-  /* Typography */
+  /* Typography — Plus Jakarta Sans, readable floor >= 13px */
   --font: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --text-xs: 0.78rem;
-  --text-sm: 0.9rem;
-  --text-base: 1rem;
-  --text-lg: 1.125rem;
+  --fs-h1: clamp(2.1rem, 4.4vw, 3.4rem);
+  --fs-h2: clamp(1.9rem, 3.4vw, 2.85rem);
+  --fs-h3: clamp(1.12rem, 1.45vw, 1.28rem);
+  --fs-big: clamp(1.22rem, 1.9vw, 1.58rem);
+  --fs-lead: clamp(1rem, 1.25vw, 1.08rem);
+  --fs-body: 1rem;            /* 16px */
+  --fs-mission: 0.97rem;      /* 15.5px (>= 15px) */
+  --fs-sm: 0.9rem;            /* 14.4px */
+  --fs-label: 0.8125rem;      /* 13px minimum floor */
 
-  /* Layout & spacing */
+  /* Layout, spacing & gaps */
   --container: 76rem;
   --gutter: clamp(1rem, 3vw, 1.5rem);
-  --space: clamp(4.25rem, 7.5vw, 7rem);
-  --space-sm: clamp(2.5rem, 5vw, 4rem);
+  --space: clamp(3.75rem, 6.2vw, 5.75rem);
+  --space-sm: clamp(2.25rem, 4.2vw, 3.5rem);
+  --gap-sm: 0.75rem;
+  --gap-md: 1.15rem;
+  --gap-lg: clamp(1.75rem, 3.6vw, 3.25rem);
   --nav: 4.5rem;
-  --topbar-h: 2.15rem;
+  --topbar-h: 2.25rem;
+  --btn-h: 2.75rem;
+  --btn-h-sm: 2.4rem;
 
-  /* Radii & elevation */
-  --radius-sm: 0.55rem;
-  --radius-md: 0.95rem;
-  --radius-lg: 1.5rem;
+  /* Radii & elevation (single cohesive system) */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.85rem;
+  --radius-lg: 1.25rem;
   --radius-pill: 999px;
-  --shadow-sm: 0 6px 18px rgba(53, 27, 23, 0.06);
-  --shadow-md: 0 14px 34px rgba(53, 27, 23, 0.09);
-  --shadow-lg: 0 24px 56px rgba(53, 27, 23, 0.14);
+  --shadow-sm: 0 4px 14px rgba(53, 27, 23, 0.05);
+  --shadow-md: 0 10px 26px rgba(53, 27, 23, 0.08);
+  --shadow-lg: 0 18px 42px rgba(53, 27, 23, 0.12);
 
   /* Motion */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
   --t-fast: 0.2s;
-  --t-base: 0.32s;
-  --t-slow: 0.65s;
+  --t-base: 0.3s;
+  --t-slow: 0.55s;
 }

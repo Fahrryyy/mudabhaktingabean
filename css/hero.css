@@ -43,21 +43,10 @@
   height: 100%;
   object-fit: cover;
   object-position: 50% 96%;
+  opacity: 1;
   transform: translate3d(calc(var(--x) * -10px), calc(var(--y) * -6px), 0) scale(1.015);
   transition: transform 0.25s ease-out;
-  animation: hero-enter 1.05s var(--ease-out) both;
-  will-change: transform, opacity;
-}
-
-@keyframes hero-enter {
-  from {
-    opacity: 0;
-    transform: translate3d(0, 10px, 0) scale(1.045);
-  }
-  to {
-    opacity: 1;
-    transform: translate3d(calc(var(--x) * -10px), calc(var(--y) * -6px), 0) scale(1.015);
-  }
+  will-change: transform;
 }
 
 /* =========================================================
@@ -146,23 +135,7 @@
   }
 }
 
-/* Gentle scrim strictly along top edge on desktop so navbar stays effortless to read */
-@media (min-width: 1024px) {
-  .pano-frame::before {
-    content: "";
-    position: absolute;
-    inset: 0 0 auto 0;
-    height: calc(var(--nav) + 2.5rem);
-    background: linear-gradient(
-      to bottom,
-      rgba(255, 248, 239, 0.34) 0%,
-      rgba(255, 248, 239, 0.08) 60%,
-      rgba(255, 248, 239, 0) 100%
-    );
-    pointer-events: none;
-    z-index: 3;
-  }
-}
+/* No white washout scrim over the hero artwork — illustration stays vivid from edge to edge */
 
 /* =========================================================
    3-LAYER SEAMLESS ORGANIC CLOUD WAVE TRANSITION
@@ -272,18 +245,8 @@
   /* Frames full youth group (x: 26%–85%) + Tugu Yogyakarta cleanly, hides mirrored strip behind wave */
   .pano-art > img {
     object-position: 56% 99%;
-    animation: hero-enter-mobile 0.85s var(--ease-out) both;
-  }
-
-  @keyframes hero-enter-mobile {
-    from {
-      opacity: 0;
-      transform: scale(1.03);
-    }
-    to {
-      opacity: 1;
-      transform: scale(1);
-    }
+    opacity: 1;
+    transform: none;
   }
 
   .sky-clouds {
