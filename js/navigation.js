@@ -2,6 +2,7 @@ const header = document.querySelector('.header');
 const burger = document.querySelector('.burger');
 const dropdown = document.querySelector('.dropdown');
 const toggle = dropdown?.querySelector('.dropdown-toggle');
+const backTop = document.querySelector('.back-top');
 
 function setDropdown(open) {
   if (!dropdown || !toggle) return;
@@ -18,8 +19,9 @@ function setMenu(open) {
 }
 
 function onScroll() {
-  if (!header) return;
-  header.classList.toggle('solid', window.scrollY > 36);
+  const y = window.scrollY;
+  header?.classList.toggle('solid', y > 36);
+  backTop?.classList.toggle('visible', y > 480);
 }
 
 burger?.addEventListener('click', () => {
@@ -29,6 +31,10 @@ burger?.addEventListener('click', () => {
 toggle?.addEventListener('click', (e) => {
   e.stopPropagation();
   setDropdown(!dropdown.classList.contains('show'));
+});
+
+backTop?.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 });
 
 document.addEventListener('click', (e) => {

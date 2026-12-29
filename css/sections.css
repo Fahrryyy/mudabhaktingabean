@@ -75,11 +75,18 @@
 
 .portrait-frame img {
   width: 100%;
-  aspect-ratio: 16 / 10.5;
+  aspect-ratio: 3 / 4;
+  max-height: 31rem;
   object-fit: cover;
-  object-position: center 26%;
+  object-position: center 14%;
   border-radius: 0.35rem 2.75rem 0.35rem 0.35rem;
   transition: transform 0.6s var(--ease-out);
+}
+
+.portrait-card-sm {
+  max-width: 24.5rem;
+  margin-inline: auto;
+  width: 100%;
 }
 
 .portrait-card:hover .portrait-frame img {
@@ -212,29 +219,42 @@
 }
 
 .vm-mission {
-  display: flex;
-  flex-direction: column;
-  gap: 0.7rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.9rem 1.25rem;
 }
 
 .vm-mission li {
-  display: grid;
-  grid-template-columns: 1.3rem 1fr;
-  gap: 0.5rem;
-  align-items: baseline;
-  font-weight: 600;
-  color: var(--ink);
-  font-size: 0.98rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.95rem 1.05rem;
+  border-radius: var(--radius-md);
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-left: 3.5px solid var(--orange);
 }
 
-.vm-mission li::before {
-  content: "";
-  width: 0.55rem;
-  height: 0.55rem;
-  border-radius: 50%;
-  background: var(--orange);
-  justify-self: center;
-  transform: translateY(-1px);
+.vm-mission li strong {
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: var(--red);
+  line-height: 1.25;
+}
+
+.vm-mission li span {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+  line-height: 1.5;
+}
+
+.vm-vision-quote {
+  font-size: clamp(1.38rem, 2.5vw, 1.95rem);
+  font-weight: 800;
+  line-height: 1.32;
+  letter-spacing: -0.025em;
+  color: var(--ink);
 }
 
 .vm-sheet .note {
@@ -654,8 +674,126 @@
   font-size: 0.94rem;
 }
 
+/* Agenda empty/info card for upcoming unannounced schedules */
+.agenda-empty {
+  background: rgba(255, 248, 239, 0.14);
+  border: 1.5px dashed rgba(255, 248, 239, 0.45);
+  border-radius: var(--radius-lg);
+  padding: 1.35rem 1.65rem;
+  color: rgba(255, 248, 239, 0.94);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.85rem 1.5rem;
+}
+
+.agenda-empty strong {
+  display: block;
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+  color: var(--yellow);
+}
+
+.agenda-empty p {
+  font-size: 0.92rem;
+  max-width: 44rem;
+}
+
 /* =========================================================
-   GALERI DOKUMENTASI — Editorial Varied Mosaic (all 5 real photos)
+   FEATURED VIDEO — Aftermovie HUT RI 2026
+   ========================================================= */
+
+.video-section {
+  background: var(--ink);
+  color: var(--white);
+  border-top: 1px solid rgba(255, 187, 92, 0.18);
+}
+
+.video-section .kicker {
+  color: var(--yellow);
+}
+
+.video-section h2 {
+  color: var(--white);
+}
+
+.video-section .lead {
+  color: rgba(255, 248, 239, 0.84);
+}
+
+.video-showcase {
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  gap: clamp(1.75rem, 4vw, 3rem);
+  align-items: center;
+}
+
+.video-frame {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: #1B0D0B;
+  border: 1px solid rgba(255, 187, 92, 0.28);
+  box-shadow: var(--shadow-lg);
+  aspect-ratio: 16 / 9;
+}
+
+.video-frame video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: #1B0D0B;
+}
+
+.video-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+
+.video-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.28rem 0.75rem;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 155, 80, 0.2);
+  color: var(--yellow);
+  border: 1px solid rgba(255, 187, 92, 0.35);
+}
+
+.video-meta h3 {
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+  color: var(--white);
+  margin-bottom: 0;
+}
+
+.video-meta p {
+  color: rgba(255, 248, 239, 0.82);
+  font-size: 0.97rem;
+  line-height: 1.65;
+}
+
+.video-meta .btn.ghost {
+  color: var(--white);
+  border-color: rgba(255, 248, 239, 0.55);
+}
+
+.video-meta .btn.ghost:hover {
+  background: var(--white);
+  color: var(--ink);
+  border-color: var(--white);
+}
+
+/* =========================================================
+   GALERI DOKUMENTASI — Editorial Varied Mosaic (Homepage Highlights)
    ========================================================= */
 
 .gallery {
@@ -737,12 +875,30 @@
   white-space: nowrap;
 }
 
-/* Varied editorial sizes across 2 balanced rows */
-.shot-1 { grid-column: span 8; aspect-ratio: 16 / 9.2; }
-.shot-2 { grid-column: span 4; aspect-ratio: 1 / 1.15; }
-.shot-3 { grid-column: span 4; aspect-ratio: 4 / 3.2; }
-.shot-4 { grid-column: span 4; aspect-ratio: 4 / 3.2; }
-.shot-5 { grid-column: span 4; aspect-ratio: 4 / 3.2; }
+/* Curated 6-photo homepage highlights across categories */
+.shot-1 { grid-column: span 7; aspect-ratio: 16 / 9.4; }
+.shot-2 { grid-column: span 5; aspect-ratio: 16 / 13.2; }
+.shot-3 { grid-column: span 4; aspect-ratio: 4 / 3.4; }
+.shot-4 { grid-column: span 4; aspect-ratio: 4 / 3.4; }
+.shot-5 { grid-column: span 4; aspect-ratio: 4 / 3.4; }
+.shot-6 { grid-column: span 12; aspect-ratio: 16 / 6.2; }
+
+.gallery-cta {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 1.5rem;
+  border-top: 1.5px solid var(--line);
+}
+
+.gallery-cta p {
+  color: var(--ink-soft);
+  font-size: 0.96rem;
+  font-weight: 500;
+}
 
 /* =========================================================
    CTA — Warm Orange Editorial Band
@@ -827,8 +983,102 @@
 
 .footer .container {
   display: grid;
-  grid-template-columns: 1.65fr 0.75fr 1.25fr;
-  gap: clamp(2rem, 4vw, 3.2rem);
+  grid-template-columns: 1.35fr 0.65fr 1fr 1.15fr;
+  gap: clamp(2rem, 3.6vw, 2.8rem);
+}
+
+.footer-social {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-top: 0.25rem;
+}
+
+.footer-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: rgba(255, 248, 239, 0.9);
+  padding-block: 0.15rem;
+  word-break: break-word;
+  transition: color var(--t-fast) var(--ease-soft), transform var(--t-fast) var(--ease-out);
+}
+
+.footer-contact-link:hover {
+  color: var(--yellow);
+  transform: translateX(3px);
+}
+
+.footer-contact-link .icon {
+  width: 1.1rem;
+  height: 1.1rem;
+  color: var(--yellow);
+  flex-shrink: 0;
+}
+
+.map-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  background: rgba(255, 248, 239, 0.06);
+  border: 1px solid rgba(255, 187, 92, 0.26);
+  border-radius: var(--radius-md);
+  padding: 1.15rem 1.2rem;
+}
+
+.map-card-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+}
+
+.map-pin-badge {
+  width: 2.35rem;
+  height: 2.35rem;
+  border-radius: 0.65rem;
+  background: var(--red);
+  color: var(--white);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.map-pin-badge .icon {
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+.map-card p {
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: rgba(255, 248, 239, 0.86);
+}
+
+.map-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 2.55rem;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-pill);
+  background: var(--orange);
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 0.86rem;
+  transition: background var(--t-fast) var(--ease-soft), transform var(--t-fast) var(--ease-out);
+}
+
+.map-btn:hover {
+  background: var(--yellow);
+  transform: translateY(-2px);
+}
+
+.map-btn .icon {
+  width: 1rem;
+  height: 1rem;
 }
 
 .footer-brand {

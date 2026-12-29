@@ -1,536 +1,560 @@
 <!doctype html>
 <html lang="id">
-
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Muda Bhakti Ngabean — Komunitas Pemuda Dusun Ngabean</title>
-  <meta name="description"
-    content="Website resmi komunitas pemuda Muda Bhakti Ngabean, Padukuhan Ngabean, Kalurahan Banyurejo, Kapanewon Tempel, Kabupaten Sleman, DIY. Informasi profil, kegiatan, berita, dan dokumentasi.">
-  <meta property="og:title" content="Muda Bhakti Ngabean">
-  <meta property="og:description"
-    content="Komunitas pemuda Padukuhan Ngabean, Kalurahan Banyurejo, Kapanewon Tempel, Kabupaten Sleman.">
-  <meta property="og:image" content="assets/images/hero/panorama.webp">
-  <meta property="og:type" content="website">
-  <meta name="theme-color" content="#C63D2F">
-  <link rel="icon" href="assets/images/logo/logo.webp" type="image/webp">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="css/variables.css">
-  <link rel="stylesheet" href="css/reset.css">
-  <link rel="stylesheet" href="css/layout.css">
-  <link rel="stylesheet" href="css/components.css">
-  <link rel="stylesheet" href="css/sections.css">
-  <link rel="stylesheet" href="css/animations.css">
-  <link rel="stylesheet" href="css/hero.css">
-  <link rel="stylesheet" href="css/responsive.css">
-  <script src="js/data.js" defer></script>
-  <script src="js/navigation.js" defer></script>
-  <script src="js/animation.js" defer></script>
-  <script src="js/hero.js" defer></script>
-  <script src="js/gallery.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muda Bhakti Ngabean — Karang Taruna Padukuhan Ngabean</title>
+<meta name="description" content="Website resmi Karang Taruna Muda Bhakti Ngabean, Padukuhan Ngabean, Kalurahan Banyurejo, Kapanewon Tempel, Kabupaten Sleman, DIY. Profil, visi misi, kegiatan, berita, video aftermovie, dan arsip dokumentasi 2024–2026.">
+<meta property="og:title" content="Muda Bhakti Ngabean">
+<meta property="og:description" content="Muda dalam karya, tulus dalam bhakti, dari Ngabean untuk masa depan.">
+<meta property="og:image" content="assets/images/hero/panorama.webp">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#C63D2F">
+<link rel="icon" href="assets/images/logo/logo.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script src="js/data.js" defer></script>
+<script src="js/navigation.js" defer></script>
+<script src="js/animation.js" defer></script>
+<script src="js/hero.js" defer></script>
+<script src="js/gallery.js" defer></script>
 </head>
-
 <body>
-  <svg class="svg-sprite" aria-hidden="true">
-    <symbol id="i-sosial" viewBox="0 0 24 24">
-      <path d="M12 21C5 16 2 12 2 8a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 4-3 8-10 13Z" />
-    </symbol>
-    <symbol id="i-pemuda" viewBox="0 0 24 24">
-      <path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 10c0-9 14-9 14 0M16 4a4 4 0 0 1 0 7m2 3c3 1 4 3 4 7" />
-    </symbol>
-    <symbol id="i-olahraga" viewBox="0 0 24 24">
-      <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20ZM2 12h20M5 5c5 4 5 10 0 14M19 5c-5 4-5 10 0 14" />
-    </symbol>
-    <symbol id="i-seni" viewBox="0 0 24 24">
-      <path d="M9 18V5l11-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm11-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
-    </symbol>
-    <symbol id="i-didik" viewBox="0 0 24 24">
-      <path d="M12 6C9 3 5 3 2 4v15c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 2Zm0 0v15" />
-    </symbol>
-    <symbol id="i-alam" viewBox="0 0 24 24">
-      <path d="M4 20C4 9 11 4 21 3c0 11-6 17-17 17Zm0 0 10-10" />
-    </symbol>
-    <symbol id="i-pin" viewBox="0 0 24 24">
-      <path d="M12 22s7-7 7-13a7 7 0 1 0-14 0c0 6 7 13 7 13ZM12 11a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" />
-    </symbol>
-    <symbol id="i-menu" viewBox="0 0 24 24">
-      <path d="M4 7h16M4 12h16M4 17h16" />
-    </symbol>
-    <symbol id="i-close" viewBox="0 0 24 24">
-      <path d="M6 6l12 12M18 6L6 18" />
-    </symbol>
-    <symbol id="i-chevron" viewBox="0 0 24 24">
-      <path d="m6 9 6 6 6-6" />
-    </symbol>
-  </svg>
+<svg class="svg-sprite" aria-hidden="true">
+  <symbol id="i-sosial" viewBox="0 0 24 24"><path d="M12 21C5 16 2 12 2 8a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 4-3 8-10 13Z"/></symbol>
+  <symbol id="i-pemuda" viewBox="0 0 24 24"><path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 10c0-9 14-9 14 0M16 4a4 4 0 0 1 0 7m2 3c3 1 4 3 4 7"/></symbol>
+  <symbol id="i-agama" viewBox="0 0 24 24"><path d="M12 3a7 7 0 1 0 7 9 6 6 0 1 1-7-9ZM12 18v3m-3 0h6"/></symbol>
+  <symbol id="i-olahraga" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20ZM2 12h20M5 5c5 4 5 10 0 14M19 5c-5 4-5 10 0 14"/></symbol>
+  <symbol id="i-kamera" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2ZM12 17a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/></symbol>
+  <symbol id="i-alam" viewBox="0 0 24 24"><path d="M4 20C4 9 11 4 21 3c0 11-6 17-17 17Zm0 0 10-10"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-7 7-13a7 7 0 1 0-14 0c0 6 7 13 7 13ZM12 11a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></symbol>
+  <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M14 4v10a3.5 3.5 0 1 1-3-3.46M14 4c.8 2.4 2.6 4 5 4.2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5A8.5 8.5 0 1 1 21 11.5Z"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-9 9M10 7H6a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-4"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+</svg>
 
-  <a class="skip" href="#konten">Lewati ke konten utama</a>
+<a class="skip" href="#konten">Lewati ke konten utama</a>
 
-  <div class="topbar">
-    <div class="container">
-      <span class="topbar-loc">
-        <svg class="icon" aria-hidden="true">
-          <use href="#i-pin" />
-        </svg>
-        <span>Padukuhan Ngabean, Banyurejo, Tempel, Sleman</span>
-      </span>
+<div class="topbar">
+  <div class="container">
+    <a class="topbar-link" href="https://maps.app.goo.gl/EGn9qxYMfzz1mheM9" target="_blank" rel="noopener noreferrer" aria-label="Buka lokasi Padukuhan Ngabean di Google Maps">
+      <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+      <span>Padukuhan Ngabean, Banyurejo, Tempel, Sleman</span>
+    </a>
+    <div class="topbar-right">
       <span class="cms" aria-label="Login CMS belum tersedia pada tahap pertama">Login CMS menyusul</span>
     </div>
   </div>
+</div>
 
-  <header class="header">
-    <nav class="container" aria-label="Navigasi utama">
-      <a class="brand" href="#beranda">
-        <span class="brand-mark">
-          <img src="assets/images/logo/logo.webp" alt="Logo Karang Taruna Muda Bhakti Ngabean" width="42" height="41">
+<header class="header">
+  <nav class="container" aria-label="Navigasi utama">
+    <a class="brand" href="#beranda">
+      <span class="brand-mark">
+        <img src="assets/images/logo/logo.webp" alt="Logo Karang Taruna Muda Bhakti Ngabean" width="42" height="41">
+      </span>
+      <span class="brand-text">
+        Muda Bhakti Ngabean
+        <small>Karang Taruna</small>
+      </span>
+    </a>
+
+    <button type="button" class="burger" aria-expanded="false" aria-controls="menu" aria-label="Buka menu navigasi">
+      <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"/></svg>
+      <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+      <span class="burger-label">Menu</span>
+    </button>
+
+    <div id="menu" class="menu">
+      <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li class="dropdown">
+          <button type="button" class="dropdown-toggle" aria-expanded="false" aria-controls="sub">
+            Profil
+            <svg class="icon dropdown-caret" aria-hidden="true"><use href="#i-chevron"/></svg>
+          </button>
+          <ul id="sub" class="dropdown-menu">
+            <li><a href="#sambutan">Sambutan ketua</a></li>
+            <li><a href="#profil">Profil &amp; visi misi</a></li>
+            <li><a href="#program">Program</a></li>
+          </ul>
+        </li>
+        <li><a href="#kegiatan">Kegiatan</a></li>
+        <li><a href="#berita">Berita</a></li>
+        <li><a href="#video">Video</a></li>
+        <li><a href="pages/galeri.html">Galeri</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+      <a class="btn btn-nav" href="https://wa.me/62882008012345" target="_blank" rel="noopener noreferrer">Hubungi WA</a>
+    </div>
+  </nav>
+</header>
+
+<main id="konten">
+  <h1 class="sr-only">Muda Bhakti Ngabean — Karang Taruna Padukuhan Ngabean, Banyurejo, Tempel, Sleman</h1>
+
+  <!-- 1. IMAGE-ONLY ILLUSTRATED HERO -->
+  <section id="beranda" class="pano" aria-label="Ilustrasi utama Muda Bhakti Ngabean">
+    <div class="pano-frame">
+      <div class="pano-art">
+        <img
+          src="assets/images/hero/panorama.webp"
+          srcset="assets/images/hero/panorama-960.webp 960w, assets/images/hero/panorama.webp 1672w"
+          sizes="100vw"
+          width="1672"
+          height="997"
+          fetchpriority="high"
+          decoding="async"
+          alt="Ilustrasi pemuda Muda Bhakti Ngabean berkumpul bersama dengan kerja bakti, stan warga, lomba, bendera merah putih, dan Tugu Yogyakarta"
+        >
+      </div>
+
+      <div class="sky-clouds" aria-hidden="true">
+        <span class="float-cloud cloud-1">
+          <svg viewBox="0 0 260 100" xmlns="http://www.w3.org/2000/svg">
+            <path fill="#FFFFFF" stroke="#E8E1D9" stroke-width="1.5" d="M36 78c-16 0-26-11-22-24 3-10 14-16 25-14 4-19 23-31 44-27 8-14 27-20 44-13 13-11 35-10 47 4 11-5 25-3 34 6 13-2 27 8 28 22 9 3 16 12 14 22-2 10-12 24-26 24H36z"/>
+            <path fill="#F1ECE6" opacity="0.72" d="M22 70c4 5 11 8 18 8h188c11 0 20-9 22-18-8 6-19 9-31 8-14-1-24 5-40 4-22-1-34-8-58-6-22 2-36 7-56 4-15-2-29-6-43 0z"/>
+          </svg>
         </span>
-        <span class="brand-text">
-          Muda Bhakti Ngabean
-          <small>Karang Taruna</small>
+        <span class="float-cloud cloud-2">
+          <svg viewBox="0 0 200 78" xmlns="http://www.w3.org/2000/svg">
+            <path fill="#FFFFFF" stroke="#E8E1D9" stroke-width="1.4" d="M28 62c-13 0-21-9-17-19 3-9 13-13 22-11 4-15 20-24 37-20 8-11 26-12 39-3 11-4 24 0 31 9 10-2 22 5 24 16 8 2 14 9 12 17-2 7-9 11-18 11H28z"/>
+            <path fill="#EFEAE3" opacity="0.7" d="M18 55c3 4 9 7 15 7h125c8 0 15-4 17-11-7 4-16 6-27 5-15-2-25 3-40 2-19-1-31-6-50-3-13 2-28-4-40 0z"/>
+          </svg>
         </span>
-      </a>
+        <span class="float-cloud cloud-3">
+          <svg viewBox="0 0 300 106" xmlns="http://www.w3.org/2000/svg">
+            <path fill="#FFFFFF" stroke="#E8E1D9" stroke-width="1.5" d="M40 84c-19 0-30-13-24-27 4-11 18-17 30-14 6-21 28-33 52-27 11-16 34-21 54-11 15-12 40-10 53 6 13-4 29 1 38 11 15-1 30 9 31 24 10 3 18 12 15 23-3 10-13 15-24 15H40z"/>
+            <path fill="#F1ECE6" opacity="0.68" d="M24 76c4 5 11 8 19 8h222c10 0 18-5 21-13-11 6-25 8-39 7-17-2-32 4-51 3-26-2-42-8-68-5-24 3-45 6-67 2-13-2-26-6-37-2z"/>
+          </svg>
+        </span>
+        <span class="float-cloud cloud-4">
+          <svg viewBox="0 0 180 68" xmlns="http://www.w3.org/2000/svg">
+            <path fill="#FFFFFF" stroke="#E8E1D9" stroke-width="1.3" d="M24 54c-12 0-18-8-14-17 3-7 11-11 19-9 4-12 17-20 31-16 9-9 25-9 35 1 10-3 22 2 27 10 10-1 20 6 21 15 6 2 11 7 9 13-2 3-7 3-13 3H24z"/>
+            <path fill="#EDE7E0" opacity="0.65" d="M16 49c3 3 7 5 12 5h127c7 0 12-2 14-6-10 3-22 3-34 2-18-2-34 2-52 0-16-2-35-5-67-1z"/>
+          </svg>
+        </span>
+        <span class="float-cloud cloud-5">
+          <svg viewBox="0 0 220 74" xmlns="http://www.w3.org/2000/svg">
+            <path fill="#FFFFFF" stroke="#EAE4DD" stroke-width="1.2" d="M30 58c-14 0-22-9-18-19 3-8 13-12 24-10 5-14 21-22 38-18 10-10 28-10 40 0 12-4 27 1 34 11 11-2 23 5 25 16 9 1 16 7 15 14-1 5-6 6-13 6H30z"/>
+          </svg>
+        </span>
+      </div>
 
-      <button type="button" class="burger" aria-expanded="false" aria-controls="menu" aria-label="Buka menu navigasi">
-        <svg class="icon icon-menu" aria-hidden="true">
-          <use href="#i-menu" />
+      <div class="wave" aria-hidden="true">
+        <svg class="w1" viewBox="0 0 2880 140" preserveAspectRatio="none">
+          <path fill="#EAE4DD" d="M0 70 C55 24 138 20 198 54 C244 8 342 10 398 48 C462 32 518 42 562 66 C616 14 726 10 792 50 C852 18 932 22 982 58 C1048 16 1164 12 1226 52 C1282 26 1382 32 1440 70 C1495 24 1578 20 1638 54 C1684 8 1782 10 1838 48 C1902 32 1958 42 2002 66 C2056 14 2166 10 2232 50 C2292 18 2372 22 2422 58 C2488 16 2604 12 2666 52 C2722 26 2822 32 2880 70 L2880 140 L0 140 Z"/>
         </svg>
-        <svg class="icon icon-close" aria-hidden="true">
-          <use href="#i-close" />
+        <svg class="w2" viewBox="0 0 2880 140" preserveAspectRatio="none">
+          <path fill="#F9F6F2" d="M0 84 C68 42 154 38 216 70 C282 20 396 22 456 64 C508 42 572 44 624 72 C686 24 794 26 854 68 C912 36 992 34 1046 66 C1114 22 1236 22 1296 64 C1344 48 1400 56 1440 84 C1508 42 1594 38 1656 70 C1722 20 1836 22 1896 64 C1948 42 2012 44 2064 72 C2126 24 2234 26 2294 68 C2352 36 2432 34 2486 66 C2554 22 2676 22 2736 64 C2784 48 2840 56 2880 84 L2880 140 L0 140 Z"/>
         </svg>
-        <span class="burger-label">Menu</span>
-      </button>
-
-      <div id="menu" class="menu">
-        <ul>
-          <li><a href="#beranda">Beranda</a></li>
-          <li class="dropdown">
-            <button type="button" class="dropdown-toggle" aria-expanded="false" aria-controls="sub">
-              Profil
-              <svg class="icon dropdown-caret" aria-hidden="true">
-                <use href="#i-chevron" />
-              </svg>
-            </button>
-            <ul id="sub" class="dropdown-menu">
-              <li><a href="#sambutan">Sambutan ketua</a></li>
-              <li><a href="#profil">Tentang kami</a></li>
-              <li><a href="#program">Program</a></li>
-            </ul>
-          </li>
-          <li><a href="#kegiatan">Kegiatan</a></li>
-          <li><a href="#berita">Berita</a></li>
-          <li><a href="#galeri">Galeri</a></li>
-          <li><a href="#kontak">Kontak</a></li>
-        </ul>
-        <a class="btn btn-nav" href="#gabung">Bergabung</a>
+        <svg class="w3" viewBox="0 0 2880 140" preserveAspectRatio="none">
+          <path fill="#FFFFFF" d="M0 98 C74 52 178 48 242 84 C304 38 408 42 468 80 C534 52 622 50 678 86 C746 36 862 34 926 78 C992 50 1086 48 1146 84 C1218 44 1326 42 1384 82 C1408 86 1424 92 1440 98 C1514 52 1618 48 1682 84 C1744 38 1848 42 1908 80 C1974 52 2062 50 2118 86 C2186 36 2302 34 2366 78 C2432 50 2526 48 2586 84 C2658 44 2766 42 2824 82 C2848 86 2864 92 2880 98 L2880 140 L0 140 Z"/>
+        </svg>
       </div>
-    </nav>
-  </header>
+    </div>
+  </section>
 
-  <main id="konten">
-    <h1 class="sr-only">Muda Bhakti Ngabean, komunitas pemuda Padukuhan Ngabean, Banyurejo, Tempel, Sleman</h1>
-
-    <!-- IMAGE-ONLY ILLUSTRATED HERO -->
-    <section id="beranda" class="pano" aria-label="Ilustrasi utama Muda Bhakti Ngabean">
-      <div class="pano-frame">
-        <div class="pano-art">
-          <img src="assets/images/hero/panorama.webp"
-            srcset="assets/images/hero/panorama-960.webp 960w, assets/images/hero/panorama.webp 1672w" sizes="100vw"
-            width="1672" height="997" fetchpriority="high" decoding="async"
-            alt="Ilustrasi pemuda Muda Bhakti Ngabean berkumpul bersama dengan kerja bakti, stan warga, lomba, bendera merah putih, dan Tugu Yogyakarta">
-        </div>
-
-        <!-- Atmospheric organic floating SVG clouds -->
-        <div class="sky-clouds" aria-hidden="true">
-          <span class="float-cloud cloud-1">
-            <svg viewBox="0 0 260 100" xmlns="http://www.w3.org/2000/svg">
-              <path fill="#FFFFFF" stroke="#E8E1D9" stroke-width="1.5"
-                d="M36 78c-16 0-26-11-22-24 3-10 14-16 25-14 4-19 23-31 44-27 8-14 27-20 44-13 13-11 35-10 47 4 11-5 25-3 34 6 13-2 27 8 28 22 9 3 16 12 14 22-2 10-12 24-26 24H36z" />
-              <path fill="#F1ECE6" opacity="0.72"
-                d="M22 70c4 5 11 8 18 8h188c11 0 20-9 22-18-8 6-19 9-31 8-14-1-24 5-40 4-22-1-34-8-58-6-22 2-36 7-56 4-15-2-29-6-43 0z" />
-            </svg>
-          </span>
-          <span class="float-cloud cloud-2">
-            <svg viewBox="0 0 200 78" xmlns="http://www.w3.org/2000/svg">
-              <path fill="#FFFFFF" stroke="#E8E1D9" stroke-width="1.4"
-                d="M28 62c-13 0-21-9-17-19 3-9 13-13 22-11 4-15 20-24 37-20 8-11 26-12 39-3 11-4 24 0 31 9 10-2 22 5 24 16 8 2 14 9 12 17-2 7-9 11-18 11H28z" />
-              <path fill="#EFEAE3" opacity="0.7"
-                d="M18 55c3 4 9 7 15 7h125c8 0 15-4 17-11-7 4-16 6-27 5-15-2-25 3-40 2-19-1-31-6-50-3-13 2-28-4-40 0z" />
-            </svg>
-          </span>
-          <span class="float-cloud cloud-3">
-            <svg viewBox="0 0 300 106" xmlns="http://www.w3.org/2000/svg">
-              <path fill="#FFFFFF" stroke="#E8E1D9" stroke-width="1.5"
-                d="M40 84c-19 0-30-13-24-27 4-11 18-17 30-14 6-21 28-33 52-27 11-16 34-21 54-11 15-12 40-10 53 6 13-4 29 1 38 11 15-1 30 9 31 24 10 3 18 12 15 23-3 10-13 15-24 15H40z" />
-              <path fill="#F1ECE6" opacity="0.68"
-                d="M24 76c4 5 11 8 19 8h222c10 0 18-5 21-13-11 6-25 8-39 7-17-2-32 4-51 3-26-2-42-8-68-5-24 3-45 6-67 2-13-2-26-6-37-2z" />
-            </svg>
-          </span>
-          <span class="float-cloud cloud-4">
-            <svg viewBox="0 0 180 68" xmlns="http://www.w3.org/2000/svg">
-              <path fill="#FFFFFF" stroke="#E8E1D9" stroke-width="1.3"
-                d="M24 54c-12 0-18-8-14-17 3-7 11-11 19-9 4-12 17-20 31-16 9-9 25-9 35 1 10-3 22 2 27 10 10-1 20 6 21 15 6 2 11 7 9 13-2 3-7 3-13 3H24z" />
-              <path fill="#EDE7E0" opacity="0.65"
-                d="M16 49c3 3 7 5 12 5h127c7 0 12-2 14-6-10 3-22 3-34 2-18-2-34 2-52 0-16-2-35-5-67-1z" />
-            </svg>
-          </span>
-          <span class="float-cloud cloud-5">
-            <svg viewBox="0 0 220 74" xmlns="http://www.w3.org/2000/svg">
-              <path fill="#FFFFFF" stroke="#EAE4DD" stroke-width="1.2"
-                d="M30 58c-14 0-22-9-18-19 3-8 13-12 24-10 5-14 21-22 38-18 10-10 28-10 40 0 12-4 27 1 34 11 11-2 23 5 25 16 9 1 16 7 15 14-1 5-6 6-13 6H30z" />
-            </svg>
-          </span>
-        </div>
-
-        <!-- 3-Layer seamless organic cloud wave transition (viewBox 2880 = 2x 1440 exact tiles) -->
-        <div class="wave" aria-hidden="true">
-          <svg class="w1" viewBox="0 0 2880 140" preserveAspectRatio="none">
-            <path fill="#EAE4DD"
-              d="M0 70 C55 24 138 20 198 54 C244 8 342 10 398 48 C462 32 518 42 562 66 C616 14 726 10 792 50 C852 18 932 22 982 58 C1048 16 1164 12 1226 52 C1282 26 1382 32 1440 70 C1495 24 1578 20 1638 54 C1684 8 1782 10 1838 48 C1902 32 1958 42 2002 66 C2056 14 2166 10 2232 50 C2292 18 2372 22 2422 58 C2488 16 2604 12 2666 52 C2722 26 2822 32 2880 70 L2880 140 L0 140 Z" />
-          </svg>
-          <svg class="w2" viewBox="0 0 2880 140" preserveAspectRatio="none">
-            <path fill="#F9F6F2"
-              d="M0 84 C68 42 154 38 216 70 C282 20 396 22 456 64 C508 42 572 44 624 72 C686 24 794 26 854 68 C912 36 992 34 1046 66 C1114 22 1236 22 1296 64 C1344 48 1400 56 1440 84 C1508 42 1594 38 1656 70 C1722 20 1836 22 1896 64 C1948 42 2012 44 2064 72 C2126 24 2234 26 2294 68 C2352 36 2432 34 2486 66 C2554 22 2676 22 2736 64 C2784 48 2840 56 2880 84 L2880 140 L0 140 Z" />
-          </svg>
-          <svg class="w3" viewBox="0 0 2880 140" preserveAspectRatio="none">
-            <path fill="#FFFFFF"
-              d="M0 98 C74 52 178 48 242 84 C304 38 408 42 468 80 C534 52 622 50 678 86 C746 36 862 34 926 78 C992 50 1086 48 1146 84 C1218 44 1326 42 1384 82 C1408 86 1424 92 1440 98 C1514 52 1618 48 1682 84 C1744 38 1848 42 1908 80 C1974 52 2062 50 2118 86 C2186 36 2302 34 2366 78 C2432 50 2526 48 2586 84 C2658 44 2766 42 2824 82 C2848 86 2864 92 2880 98 L2880 140 L0 140 Z" />
-          </svg>
+  <!-- 2. SAMBUTAN KETUA -->
+  <section id="sambutan" class="section welcome">
+    <div class="container split">
+      <div class="welcome-copy reveal">
+        <p class="kicker">Sambutan Ketua</p>
+        <h2>Bersama pemuda, tumbuh bersama warga</h2>
+        <p class="big">Selamat datang di website resmi Karang Taruna Muda Bhakti Ngabean.</p>
+        <p>Website ini hadir sebagai ruang informasi, dokumentasi kegiatan, dan jembatan komunikasi antara pemuda Muda Bhakti Ngabean dengan masyarakat Padukuhan Ngabean.</p>
+        <p>Kami terus belajar menjaga kebersamaan, berpartisipasi dalam kegiatan kemasyarakatan, serta membuka ruang kreativitas bagi generasi muda untuk memberi manfaat nyata bagi lingkungan sekitar.</p>
+        <div class="sign">
+          <b>Hafiz Fajar</b>
+          <span>Ketua Karang Taruna Muda Bhakti Ngabean</span>
         </div>
       </div>
-    </section>
 
-    <!-- SAMBUTAN KETUA -->
-    <section id="sambutan" class="section welcome">
-      <div class="container split">
-        <div class="welcome-copy reveal">
-          <p class="kicker">Sambutan</p>
-          <h2>Dari ketua, untuk warga Ngabean</h2>
-          <span class="quote-mark" aria-hidden="true">“</span>
-          <p class="big">Selamat datang di ruang informasi digital Muda Bhakti Ngabean.</p>
-          <p>Melalui website ini, warga dan generasi muda Padukuhan Ngabean dapat mengenal aktivitas organisasi,
-            mengikuti kabar terbaru, dan bersama-sama terlibat dalam kegiatan dusun.</p>
-          <div class="sign">
-            <b>Ketua Muda Bhakti Ngabean</b>
-            <span>Nama ketua dan naskah sambutan resmi menunggu konfirmasi pengurus.</span>
-          </div>
+      <figure class="portrait-card portrait-card-sm reveal reveal-delay-1">
+        <div class="portrait-frame">
+          <img
+            src="assets/images/logo/ketua.webp"
+            alt="Potret Hafiz Fajar, Ketua Karang Taruna Muda Bhakti Ngabean"
+            loading="lazy"
+            width="640"
+            height="960"
+          >
         </div>
+        <figcaption>
+          <strong>Hafiz Fajar</strong>
+          <span>Ketua Muda Bhakti Ngabean</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
 
-        <figure class="portrait-card reveal reveal-delay-1">
-          <div class="portrait-frame">
-            <img src="assets/images/gallery/duduk.webp"
-              alt="Dokumentasi kebersamaan pemuda Ngabean duduk bersama pada peringatan HUT RI ke-81" loading="lazy"
-              width="800" height="512">
-          </div>
-          <figcaption>
-            <strong>Dokumentasi HUT RI ke-81, Dusun Ngabean (2026)</strong>
-            <span>Foto potret resmi ketua belum tersedia di aset proyek.</span>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- PROFIL ORGANISASI -->
-    <section id="profil" class="section profile">
-      <div class="container">
-        <div class="split">
-          <div class="reveal">
-            <p class="kicker">Profil Organisasi</p>
-            <h2>Wadah pemuda yang dekat dengan warganya</h2>
-            <p class="lead">Ruang bagi generasi muda Padukuhan Ngabean untuk saling mengenal, belajar berorganisasi,
-              berkarya, dan memberi manfaat nyata bagi lingkungan sekitar.</p>
-
-            <div class="profile-history">
-              <h3>Sejarah singkat</h3>
-              <p>Catatan sejarah berdirinya organisasi sedang dihimpun bersama pengurus. Informasi tahun berdiri dan
-                statistik anggota belum dicantumkan sebelum dikonfirmasi secara resmi.</p>
-            </div>
-
-            <div class="profile-loc" aria-label="Wilayah organisasi">
-              <span class="loc-chip">Padukuhan Ngabean</span>
-              <span class="loc-chip">Kalurahan Banyurejo</span>
-              <span class="loc-chip">Kapanewon Tempel</span>
-              <span class="loc-chip">Kabupaten Sleman</span>
-              <span class="loc-chip">DI Yogyakarta</span>
-            </div>
-          </div>
-
-          <ol class="values reveal reveal-delay-1">
-            <li>
-              <h3>Kekeluargaan</h3>
-              <p>Menjaga kehangatan hubungan antarpemuda serta kedekatan dengan seluruh warga dusun.</p>
-            </li>
-            <li>
-              <h3>Gotong royong</h3>
-              <p>Menyelesaikan kebutuhan dan kegiatan bersama secara sukarela dan saling membantu.</p>
-            </li>
-            <li>
-              <h3>Berkembang</h3>
-              <p>Membuka ruang belajar keterampilan, kepemimpinan, dan kreativitas generasi muda.</p>
-            </li>
-          </ol>
-        </div>
-
-        <div class="vm-sheet reveal">
-          <div>
-            <p class="vm-label">Visi</p>
-            <p class="big">Pemuda yang rukun, kreatif, dan bermanfaat bagi warga.</p>
-          </div>
-          <div>
-            <p class="vm-label">Misi</p>
-            <ul class="vm-mission">
-              <li>Menghidupkan semangat gotong royong di lingkungan dusun.</li>
-              <li>Membuka ruang belajar, berorganisasi, dan berkarya bagi pemuda.</li>
-              <li>Merawat tradisi serta budaya setempat bersama masyarakat.</li>
-            </ul>
-          </div>
-          <p class="note">Rumusan visi, misi, dan nilai di atas merupakan draf sementara. Data statistik organisasi
-            (tahun berdiri, jumlah anggota, program kerja terlaksana) akan ditambahkan setelah dikonfirmasi pengurus.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROGRAM DAN KEGIATAN -->
-    <section id="program" class="section programs">
-      <div class="container">
-        <div class="section-head-split reveal">
-          <div>
-            <p class="kicker">Program dan Kegiatan</p>
-            <h2>Pilih ruangmu untuk berkontribusi</h2>
-          </div>
-          <p class="lead">Contoh bidang kegiatan yang direncanakan berdasarkan PRD. Susunan program kerja resmi menunggu
-            pengesahan pengurus.</p>
-        </div>
-
-        <div class="bento">
-          <article class="prog p0 reveal">
-            <div class="prog-icon"><svg class="icon" aria-hidden="true">
-                <use href="#i-sosial" />
-              </svg></div>
-            <h3>Sosial dan kemasyarakatan</h3>
-            <p>Gotong royong, bakti sosial, dan hadir membantu warga dalam berbagai kegiatan bersama di Padukuhan
-              Ngabean.</p>
-            <a class="prog-link" href="#gabung">Tanya bidang sosial</a>
-          </article>
-
-          <article class="prog p1 reveal">
-            <div class="prog-icon"><svg class="icon" aria-hidden="true">
-                <use href="#i-pemuda" />
-              </svg></div>
-            <h3>Kepemudaan</h3>
-            <p>Ruang belajar berorganisasi, komunikasi, dan kepemimpinan untuk anggota.</p>
-            <a class="prog-link" href="#gabung">Tanya kepemudaan</a>
-          </article>
-
-          <article class="prog p2 reveal">
-            <div class="prog-icon"><svg class="icon" aria-hidden="true">
-                <use href="#i-olahraga" />
-              </svg></div>
-            <h3>Olahraga</h3>
-            <p>Latihan rutin dan pertandingan persahabatan antarpemuda.</p>
-            <a class="prog-link" href="#gabung">Tanya olahraga</a>
-          </article>
-
-          <article class="prog p3 reveal">
-            <div class="prog-icon"><svg class="icon" aria-hidden="true">
-                <use href="#i-seni" />
-              </svg></div>
-            <h3>Seni dan budaya</h3>
-            <p>Panggung bagi bakat kreatif serta pelestarian tradisi setempat.</p>
-            <a class="prog-link" href="#gabung">Tanya seni &amp; budaya</a>
-          </article>
-
-          <article class="prog p4 reveal">
-            <div class="prog-icon"><svg class="icon" aria-hidden="true">
-                <use href="#i-didik" />
-              </svg></div>
-            <h3>Pendidikan</h3>
-            <p>Belajar bersama dan saling berbagi keterampilan praktis.</p>
-            <a class="prog-link" href="#gabung">Tanya pendidikan</a>
-          </article>
-
-          <article class="prog p5 reveal">
-            <div class="prog-icon"><svg class="icon" aria-hidden="true">
-                <use href="#i-alam" />
-              </svg></div>
-            <div class="p5-body">
-              <h3>Lingkungan</h3>
-              <p>Merawat kebersihan, kerapian, dan kenyamanan lingkungan dusun bersama warga.</p>
-            </div>
-            <a class="prog-link" href="#gabung">Tanya bidang lingkungan</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- AGENDA KEGIATAN -->
-    <section id="kegiatan" class="section agenda">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="kicker">Agenda Kegiatan</p>
-          <h2>Yang sedang disiapkan</h2>
-          <p class="lead">Contoh susunan agenda kegiatan. Jadwal resmi belum ditetapkan pengurus sehingga tanggal
-            ditulis apa adanya.</p>
-        </div>
-        <ol class="agenda-list" data-list="agenda"></ol>
-      </div>
-    </section>
-
-    <!-- BERITA -->
-    <section id="berita" class="section news-section">
-      <div class="container">
-        <div class="section-head-split reveal">
-          <div>
-            <p class="kicker">Berita dan Informasi</p>
-            <h2>Kabar dari lapangan</h2>
-          </div>
-          <p class="lead">Dokumentasi nyata dan contoh susunan kabar organisasi. Artikel resmi akan diperbarui oleh
-            pengurus.</p>
-        </div>
-        <div class="newsgrid" data-list="news"></div>
-      </div>
-    </section>
-
-    <!-- GALERI DOKUMENTASI -->
-    <section id="galeri" class="section gallery">
-      <div class="container">
-        <div class="section-head-split reveal">
-          <div>
-            <p class="kicker">Galeri Dokumentasi</p>
-            <h2>HUT RI ke-81 di Ngabean</h2>
-          </div>
-          <p class="lead">Dokumentasi asli peringatan HUT RI ke-81, Dusun Ngabean, tahun 2026. Klik foto untuk membuka
-            tampilan penuh.</p>
-        </div>
-
-        <div class="mosaic">
-          <button type="button" class="shot shot-1 reveal"
-            data-caption="Malam puncak peringatan HUT RI ke-81 di panggung Dusun Ngabean, 2026">
-            <img src="assets/images/gallery/malam.webp"
-              alt="Pemuda Ngabean berfoto bersama di panggung malam puncak HUT RI ke-81" loading="lazy" width="1600"
-              height="900">
-            <span class="shot-label">
-              <span class="shot-title">Malam puncak HUT RI ke-81</span>
-              <span class="shot-pill">Lihat</span>
-            </span>
-          </button>
-
-          <button type="button" class="shot shot-2 reveal reveal-delay-1"
-            data-caption="Barisan pemuda berseragam di sisi kiri panggung malam puncak HUT RI ke-81">
-            <img src="assets/images/gallery/kiri.webp"
-              alt="Barisan pemuda Muda Bhakti Ngabean berseragam di panggung malam" loading="lazy" width="800"
-              height="676">
-            <span class="shot-label">
-              <span class="shot-title">Barisan seragam</span>
-              <span class="shot-pill">Lihat</span>
-            </span>
-          </button>
-
-          <button type="button" class="shot shot-3 reveal"
-            data-caption="Kebersamaan di sisi kanan panggung malam puncak HUT RI ke-81">
-            <img src="assets/images/gallery/kanan.webp"
-              alt="Pemuda dan pemudi Ngabean berfoto akrab di sisi kanan panggung" loading="lazy" width="800"
-              height="622">
-            <span class="shot-label">
-              <span class="shot-title">Gaya bersama</span>
-              <span class="shot-pill">Lihat</span>
-            </span>
-          </button>
-
-          <button type="button" class="shot shot-4 reveal reveal-delay-1"
-            data-caption="Foto bersama siang hari di depan backdrop Dirgahayu RI ke-81 Dusun Ngabean">
-            <img src="assets/images/gallery/siang.webp"
-              alt="Foto bersama warga dan pemuda Ngabean pada siang hari HUT RI ke-81" loading="lazy" width="1200"
-              height="800">
-            <span class="shot-label">
-              <span class="shot-title">Sesi siang hari</span>
-              <span class="shot-pill">Lihat</span>
-            </span>
-          </button>
-
-          <button type="button" class="shot shot-5 reveal reveal-delay-2"
-            data-caption="Momen duduk santai bersama di depan panggung HUT RI ke-81, Dusun Ngabean">
-            <img src="assets/images/gallery/duduk.webp" alt="Pemuda Ngabean duduk bersama di panggung HUT RI ke-81"
-              loading="lazy" width="800" height="512">
-            <span class="shot-label">
-              <span class="shot-title">Kebersamaan warga</span>
-              <span class="shot-pill">Lihat</span>
-            </span>
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA -->
-    <section id="gabung" class="cta">
-      <div class="container">
-        <div class="reveal">
-          <p class="kicker">Mari Terlibat</p>
-          <h2>Punya waktu, ide, atau tenaga? Ayo ikut.</h2>
-        </div>
-        <div class="cta-copy reveal reveal-delay-1">
-          <p>Pemuda, warga, dan mitra dipersilakan menyapa serta hadir pada kegiatan Muda Bhakti Ngabean berikutnya.</p>
-          <div class="actions">
-            <a class="btn" href="#kontak">Hubungi kami</a>
-            <a class="btn ghost" href="#kegiatan">Lihat agenda</a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer id="kontak" class="footer">
+  <!-- 3. PROFIL ORGANISASI & VISI MISI -->
+  <section id="profil" class="section profile">
     <div class="container">
-      <div class="footer-brand">
-        <div class="footer-mark">
-          <img src="assets/images/logo/logo.webp" alt="Logo Karang Taruna Muda Bhakti Ngabean" width="64" height="62">
+      <div class="split">
+        <div class="reveal">
+          <p class="kicker">Profil Organisasi</p>
+          <h2>Tumbuh bersama masyarakat Padukuhan Ngabean</h2>
+          <p class="lead">Muda Bhakti Ngabean adalah organisasi kepemudaan yang berperan aktif mendorong partisipasi pemuda, mempererat kebersamaan, serta mendukung kegiatan sosial dan kemasyarakatan di Padukuhan Ngabean.</p>
+
+          <div class="profile-history">
+            <h3>Nilai yang kami pegang</h3>
+            <p>Kebersamaan, gotong royong, kepedulian sosial, kreativitas pemuda, partisipasi masyarakat, solidaritas, dan pengembangan generasi muda menjadi fondasi setiap langkah organisasi.</p>
+          </div>
+
+          <div class="profile-loc" aria-label="Wilayah organisasi">
+            <span class="loc-chip">Padukuhan Ngabean</span>
+            <span class="loc-chip">Kalurahan Banyurejo</span>
+            <span class="loc-chip">Kapanewon Tempel</span>
+            <span class="loc-chip">Kabupaten Sleman</span>
+            <span class="loc-chip">DI Yogyakarta</span>
+          </div>
         </div>
-        <h2>Muda Bhakti Ngabean</h2>
-        <p>Organisasi kepemudaan Padukuhan Ngabean, Kalurahan Banyurejo, Kapanewon Tempel, Kabupaten Sleman, Daerah
-          Istimewa Yogyakarta.</p>
+
+        <ol class="values reveal reveal-delay-1">
+          <li>
+            <h3>Kegiatan bersama masyarakat</h3>
+            <p>Turut berpartisipasi dalam peringatan HUT RI, kegiatan Ramadan, malam takbiran, dan kerja bakti rutin lingkungan.</p>
+          </li>
+          <li>
+            <h3>Kebersamaan internal pemuda</h3>
+            <p>Menjaga kekompakan melalui buka puasa bersama, rekreasi pemuda, serta agenda kumpul dan diskusi anggota.</p>
+          </li>
+          <li>
+            <h3>Kreativitas &amp; dokumentasi</h3>
+            <p>Mengabadikan setiap momen kebersamaan melalui fotografi, pembuatan ID card anggota, dan video aftermovie.</p>
+          </li>
+        </ol>
       </div>
 
-      <div>
-        <h3>Navigasi</h3>
-        <ul>
-          <li><a href="#beranda">Beranda</a></li>
-          <li><a href="#profil">Profil</a></li>
-          <li><a href="#program">Program</a></li>
-          <li><a href="#kegiatan">Kegiatan</a></li>
-          <li><a href="#berita">Berita</a></li>
-          <li><a href="#galeri">Galeri</a></li>
-        </ul>
-      </div>
-
-      <div>
-        <h3>Lokasi &amp; Kontak</h3>
-        <p>Padukuhan Ngabean, Kalurahan Banyurejo, Kapanewon Tempel, Kabupaten Sleman, DIY.</p>
-        <p class="footer-note">Nomor telepon, alamat surel, dan tautan media sosial resmi belum dicantumkan. Menunggu
-          data terverifikasi dari pengurus.</p>
-      </div>
-
-      <div class="copy">
-        <span>© 2026 Muda Bhakti Ngabean.</span>
-        <span>Padukuhan Ngabean · Banyurejo · Tempel · Sleman</span>
+      <div class="vm-sheet reveal">
+        <div>
+          <p class="vm-label">Visi Resmi</p>
+          <p class="vm-vision-quote">“Muda dalam karya, tulus dalam bhakti, dari Ngabean untuk masa depan.”</p>
+        </div>
+        <div>
+          <p class="vm-label">Misi Resmi</p>
+          <ul class="vm-mission">
+            <li>
+              <strong>Kompak dalam Gerak</strong>
+              <span>Menjaga kerukunan pemuda dan keharmonisan masyarakat.</span>
+            </li>
+            <li>
+              <strong>Peduli dalam Aksi</strong>
+              <span>Tanggap terhadap sosial dan kelestarian lingkungan.</span>
+            </li>
+            <li>
+              <strong>Inovasi dalam Karya</strong>
+              <span>Mengasah kreativitas dunia digital. Kreativitas dalam dunia teknologi, seni, dan budaya.</span>
+            </li>
+            <li>
+              <strong>Mandiri dalam Ekonomi</strong>
+              <span>Mengembangkan potensi desa menjadi peluang usaha masa depan.</span>
+            </li>
+          </ul>
+        </div>
       </div>
     </div>
-  </footer>
+  </section>
 
-  <dialog class="lightbox" aria-label="Penampil foto galeri">
-    <div class="stage"></div>
-    <div class="lb-meta">
-      <p class="lb-caption" aria-live="polite"></p>
-      <span class="lb-count" aria-live="polite"></span>
+  <!-- 4. PROGRAM DAN KEGIATAN -->
+  <section id="program" class="section programs">
+    <div class="container">
+      <div class="section-head-split reveal">
+        <div>
+          <p class="kicker">Program dan Kegiatan</p>
+          <h2>Ruang gerak bersama pemuda &amp; warga</h2>
+        </div>
+        <p class="lead">Ragam kegiatan yang dijalankan bersama masyarakat maupun sebagai agenda kebersamaan internal Muda Bhakti Ngabean.</p>
+      </div>
+
+      <div class="bento">
+        <article class="prog p0 reveal">
+          <div class="prog-icon"><svg class="icon" aria-hidden="true"><use href="#i-sosial"/></svg></div>
+          <h3>Sosial dan Kemasyarakatan</h3>
+          <p>Berpartisipasi bersama masyarakat Padukuhan Ngabean dalam peringatan HUT RI, kegiatan warga, serta aksi sosial seperti cek kesehatan warga.</p>
+          <a class="prog-link" href="pages/galeri.html">Lihat dokumentasi</a>
+        </article>
+
+        <article class="prog p1 reveal">
+          <div class="prog-icon"><svg class="icon" aria-hidden="true"><use href="#i-pemuda"/></svg></div>
+          <h3>Kepemudaan</h3>
+          <p>Mempererat solidaritas melalui bukber internal, piknik kebersamaan pasca HUT RI, dan pertemuan anggota.</p>
+          <a class="prog-link" href="pages/galeri.html">Lihat arsip pemuda</a>
+        </article>
+
+        <article class="prog p2 reveal">
+          <div class="prog-icon"><svg class="icon" aria-hidden="true"><use href="#i-agama"/></svg></div>
+          <h3>Keagamaan</h3>
+          <p>Berperan aktif bersama masyarakat dalam kegiatan bulan Ramadan serta semarak malam takbiran Idulfitri.</p>
+          <a class="prog-link" href="pages/galeri.html">Lihat dokumentasi</a>
+        </article>
+
+        <article class="prog p3 reveal">
+          <div class="prog-icon"><svg class="icon" aria-hidden="true"><use href="#i-olahraga"/></svg></div>
+          <h3>Olahraga dan Kebersamaan</h3>
+          <p>Jalan sehat, senam bersama, dan perlombaan dalam rangkaian peringatan kemerdekaan bersama warga.</p>
+          <a class="prog-link" href="pages/galeri.html">Lihat momen</a>
+        </article>
+
+        <article class="prog p4 reveal">
+          <div class="prog-icon"><svg class="icon" aria-hidden="true"><use href="#i-kamera"/></svg></div>
+          <h3>Kreativitas dan Dokumentasi</h3>
+          <p>Foto ID card anggota, dokumentasi kegiatan, hingga produksi video aftermovie HUT RI secara mandiri.</p>
+          <a class="prog-link" href="#video">Tonton aftermovie</a>
+        </article>
+
+        <article class="prog p5 reveal">
+          <div class="prog-icon"><svg class="icon" aria-hidden="true"><use href="#i-alam"/></svg></div>
+          <div class="p5-body">
+            <h3>Lingkungan dan Gotong Royong · Rutin Pekan ke-2</h3>
+            <p>Aksi rutin pengumpulan dan pemilahan sampah bersama masyarakat Padukuhan Ngabean setiap pekan kedua tiap bulan.</p>
+          </div>
+          <a class="prog-link" href="#kegiatan">Lihat jadwal rutin</a>
+        </article>
+      </div>
     </div>
-    <div class="lb-nav">
-      <button type="button" data-step="-1" aria-label="Foto sebelumnya">← Sebelumnya</button>
-      <button type="button" data-step="1" aria-label="Foto berikutnya">Berikutnya →</button>
-      <button type="button" data-close aria-label="Tutup penampil foto">Tutup</button>
+  </section>
+
+  <!-- 5. AGENDA KEGIATAN (Hanya yang rutin/terverifikasi) -->
+  <section id="kegiatan" class="section agenda">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Agenda Rutin</p>
+        <h2>Kegiatan rutin yang terjadwal</h2>
+        <p class="lead">Hanya menampilkan agenda rutin terverifikasi. Kegiatan yang telah berlangsung diarsipkan pada bagian Berita dan Galeri.</p>
+      </div>
+      <ol class="agenda-list" data-list="agenda"></ol>
     </div>
-  </dialog>
+  </section>
+
+  <!-- 6. BERITA / SOROTAN DOKUMENTASI -->
+  <section id="berita" class="section news-section">
+    <div class="container">
+      <div class="section-head-split reveal">
+        <div>
+          <p class="kicker">Berita &amp; Sorotan</p>
+          <h2>Cerita dari dokumentasi nyata</h2>
+        </div>
+        <p class="lead">Ringkasan faktual dari dokumentasi kegiatan yang melibatkan masyarakat maupun kegiatan internal Muda Bhakti Ngabean.</p>
+      </div>
+      <div class="newsgrid" data-list="news"></div>
+    </div>
+  </section>
+
+  <!-- 7. FEATURED VIDEO AFTERMOVIE -->
+  <section id="video" class="section video-section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Featured Video · Aftermovie</p>
+        <h2>Semangat Kebersamaan dalam Satu Perayaan</h2>
+      </div>
+
+      <div class="video-showcase reveal">
+        <div class="video-frame">
+          <video
+            controls
+            preload="none"
+            playsinline
+            poster="assets/images/optimized/2026/agustus-01.webp"
+            aria-label="Video aftermovie Peringatan HUT RI 2026 Muda Bhakti Ngabean"
+          >
+            <source src="assets/videos/aftermovie-17-agustus-2026.mp4" type="video/mp4">
+            Browser Anda belum mendukung pemutar video HTML5.
+          </video>
+        </div>
+        <div class="video-meta">
+          <span class="video-badge">Aftermovie HUT RI 2026</span>
+          <h3>Rekap visual peringatan kemerdekaan di Ngabean</h3>
+          <p>Menghadirkan kembali momen kebersamaan, partisipasi masyarakat, dan semangat kemerdekaan dalam rangkaian peringatan HUT RI 2026 di Padukuhan Ngabean.</p>
+          <a class="btn ghost" href="pages/galeri.html#video">Buka di Arsip Galeri</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. GALERI SOROTAN (Ringkas di homepage, arsip lengkap di pages/galeri.html) -->
+  <section id="galeri" class="section gallery">
+    <div class="container">
+      <div class="section-head-split reveal">
+        <div>
+          <p class="kicker">Galeri Sorotan</p>
+          <h2>Potret kegiatan 2024–2026</h2>
+        </div>
+        <p class="lead">Cuplikan pilihan dari arsip dokumentasi Muda Bhakti Ngabean. Klik foto untuk tampilan penuh atau jelajahi seluruh arsip per tahun dan kategori.</p>
+      </div>
+
+      <div class="mosaic">
+        <button type="button" class="shot shot-1 reveal" data-full="assets/images/optimized/2026/agustus-01.webp" data-caption="Malam puncak peringatan HUT RI 2026 bersama masyarakat Padukuhan Ngabean.">
+          <img src="assets/images/thumbnails/2026/agustus-01.webp" alt="Foto bersama pemuda Muda Bhakti Ngabean pada malam puncak HUT RI 2026" loading="lazy" width="640" height="360">
+          <span class="shot-label">
+            <span class="shot-title">HUT RI 2026 · Malam Puncak</span>
+            <span class="shot-pill">Masyarakat</span>
+          </span>
+        </button>
+
+        <button type="button" class="shot shot-2 reveal reveal-delay-1" data-full="assets/images/optimized/2026/kerjabakti-02.webp" data-caption="Pemilahan sampah botol plastik dalam kerja bakti rutin pekan kedua setiap bulan bersama masyarakat.">
+          <img src="assets/images/thumbnails/2026/kerjabakti-02.webp" alt="Pemilahan sampah botol plastik saat kerja bakti rutin warga" loading="lazy" width="360" height="640">
+          <span class="shot-label">
+            <span class="shot-title">Kerja Bakti Rutin</span>
+            <span class="shot-pill">Rutin</span>
+          </span>
+        </button>
+
+        <button type="button" class="shot shot-3 reveal" data-full="assets/images/optimized/2026/takbiran-03.webp" data-caption="Pawai malam takbiran menjelang Idulfitri 2026 bersama anak-anak dan masyarakat Padukuhan Ngabean.">
+          <img src="assets/images/thumbnails/2026/takbiran-03.webp" alt="Malam takbiran Idulfitri 2026 bersama anak-anak dan warga Ngabean" loading="lazy" width="480" height="640">
+          <span class="shot-label">
+            <span class="shot-title">Takbiran 2026</span>
+            <span class="shot-pill">Masyarakat</span>
+          </span>
+        </button>
+
+        <button type="button" class="shot shot-4 reveal reveal-delay-1" data-full="assets/images/optimized/2026/piknik-01.webp" data-caption="Kebersamaan wisata pantai internal pemuda Muda Bhakti Ngabean setelah rangkaian HUT RI 2026.">
+          <img src="assets/images/thumbnails/2026/piknik-01.webp" alt="Foto bersama pemuda Muda Bhakti Ngabean saat piknik pantai 2026" loading="lazy" width="480" height="640">
+          <span class="shot-label">
+            <span class="shot-title">Piknik Pemuda</span>
+            <span class="shot-pill">Internal</span>
+          </span>
+        </button>
+
+        <button type="button" class="shot shot-5 reveal reveal-delay-2" data-full="assets/images/optimized/2025/bukber-01.webp" data-caption="Kegiatan buka puasa bersama anggota Muda Bhakti Ngabean tahun 2025.">
+          <img src="assets/images/thumbnails/2025/bukber-01.webp" alt="Buka puasa bersama pemuda Muda Bhakti Ngabean tahun 2025" loading="lazy" width="480" height="640">
+          <span class="shot-label">
+            <span class="shot-title">Bukber 2025</span>
+            <span class="shot-pill">Internal</span>
+          </span>
+        </button>
+
+        <button type="button" class="shot shot-6 reveal" data-full="assets/images/optimized/2026/jalansehat-02.webp" data-caption="Jalan sehat bersama warga dan anak-anak dalam rangkaian peringatan HUT RI 2026.">
+          <img src="assets/images/thumbnails/2026/jalansehat-02.webp" alt="Warga dan pemuda mengikuti jalan sehat HUT RI 2026" loading="lazy" width="640" height="427">
+          <span class="shot-label">
+            <span class="shot-title">Jalan Sehat HUT RI 2026</span>
+            <span class="shot-pill">Masyarakat</span>
+          </span>
+        </button>
+      </div>
+
+      <div class="gallery-cta reveal">
+        <p>Tersedia <strong>45 foto dokumentasi (2024–2026)</strong> dan <strong>1 video aftermovie</strong> lengkap dengan filter tahun &amp; kategori.</p>
+        <a class="btn" href="pages/galeri.html">Lihat Seluruh Arsip Galeri →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. CALL TO ACTION -->
+  <section id="gabung" class="cta">
+    <div class="container">
+      <div class="reveal">
+        <p class="kicker">Terhubung dengan Kami</p>
+        <h2>Punya waktu, ide, atau ingin berkolaborasi?</h2>
+      </div>
+      <div class="cta-copy reveal reveal-delay-1">
+        <p>Sapa pengurus Muda Bhakti Ngabean lewat WhatsApp atau ikuti kabar terbaru melalui media sosial resmi kami.</p>
+        <div class="actions">
+          <a class="btn" href="https://wa.me/62882008012345" target="_blank" rel="noopener noreferrer">Chat WhatsApp</a>
+          <a class="btn ghost" href="https://www.instagram.com/ngabean_city?cnvx=bzNqYnZhNDFtemoy" target="_blank" rel="noopener noreferrer">Ikuti Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- 10. FOOTER, KONTAK RESMI & GOOGLE MAPS -->
+<footer id="kontak" class="footer">
+  <div class="container">
+    <div class="footer-brand">
+      <div class="footer-mark">
+        <img src="assets/images/logo/logo.webp" alt="Logo Karang Taruna Muda Bhakti Ngabean" width="64" height="62">
+      </div>
+      <h2>Muda Bhakti Ngabean</h2>
+      <p>Organisasi kepemudaan Padukuhan Ngabean, Kalurahan Banyurejo, Kapanewon Tempel, Kabupaten Sleman, Daerah Istimewa Yogyakarta.</p>
+    </div>
+
+    <div>
+      <h3>Navigasi</h3>
+      <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#profil">Profil &amp; Visi Misi</a></li>
+        <li><a href="#program">Program</a></li>
+        <li><a href="#kegiatan">Agenda Rutin</a></li>
+        <li><a href="#berita">Berita</a></li>
+        <li><a href="pages/galeri.html">Arsip Galeri</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3>Kontak Resmi</h3>
+      <div class="footer-social">
+        <a class="footer-contact-link" href="https://wa.me/62882008012345" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>
+          <span>0882008012345</span>
+        </a>
+        <a class="footer-contact-link" href="mailto:mudabhaktingabean@gmail.com">
+          <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+          <span>mudabhaktingabean@gmail.com</span>
+        </a>
+        <a class="footer-contact-link" href="https://www.instagram.com/ngabean_city?cnvx=bzNqYnZhNDFtemoy" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" aria-hidden="true"><use href="#i-ig"/></svg>
+          <span>@ngabean_city</span>
+        </a>
+        <a class="footer-contact-link" href="https://www.tiktok.com/@mudabhaktingabean?is_from_webapp=1&amp;sender_device=pc" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" aria-hidden="true"><use href="#i-tiktok"/></svg>
+          <span>@mudabhaktingabean</span>
+        </a>
+      </div>
+    </div>
+
+    <div>
+      <h3>Lokasi Padukuhan</h3>
+      <div class="map-card">
+        <div class="map-card-head">
+          <span class="map-pin-badge"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
+          <p>Padukuhan Ngabean, Kalurahan Banyurejo, Kapanewon Tempel, Kabupaten Sleman, DIY, Indonesia.</p>
+        </div>
+        <a class="map-btn" href="https://maps.app.goo.gl/EGn9qxYMfzz1mheM9" target="_blank" rel="noopener noreferrer">
+          <span>Buka Google Maps</span>
+          <svg class="icon" aria-hidden="true"><use href="#i-ext"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="copy">
+      <span>© 2026 Muda Bhakti Ngabean.</span>
+      <span>Muda dalam karya, tulus dalam bhakti, dari Ngabean untuk masa depan.</span>
+    </div>
+  </div>
+</footer>
+
+<button type="button" class="back-top" aria-label="Kembali ke atas halaman">
+  <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg>
+</button>
+
+<dialog class="lightbox" aria-label="Penampil foto galeri">
+  <div class="stage"></div>
+  <div class="lb-meta">
+    <p class="lb-caption" aria-live="polite"></p>
+    <span class="lb-count" aria-live="polite"></span>
+  </div>
+  <div class="lb-nav">
+    <button type="button" data-step="-1" aria-label="Foto sebelumnya">← Sebelumnya</button>
+    <button type="button" data-step="1" aria-label="Foto berikutnya">Berikutnya →</button>
+    <button type="button" data-close aria-label="Tutup penampil foto">Tutup</button>
+  </div>
+</dialog>
 </body>
-
 </html>

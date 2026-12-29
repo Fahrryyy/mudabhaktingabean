@@ -1,99 +1,114 @@
-const GALLERY_DIR = 'assets/images/gallery/';
+const OPT_DIR = 'assets/images/optimized/';
+const THUMB_DIR = 'assets/images/thumbnails/';
 
 const MEDIA = {
-  malam: { src: `${GALLERY_DIR}malam.webp`, w: 1600, h: 900 },
-  siang: { src: `${GALLERY_DIR}siang.webp`, w: 1200, h: 800 },
-  kiri: { src: `${GALLERY_DIR}kiri.webp`, w: 800, h: 676 },
-  kanan: { src: `${GALLERY_DIR}kanan.webp`, w: 800, h: 622 },
-  duduk: { src: `${GALLERY_DIR}duduk.webp`, w: 800, h: 512 },
+  hutMalam: { full: `${OPT_DIR}2026/agustus-01.webp`, thumb: `${THUMB_DIR}2026/agustus-01.webp`, w: 1400, h: 788 },
+  hutUpacara: { full: `${OPT_DIR}2026/agustus-02.webp`, thumb: `${THUMB_DIR}2026/agustus-02.webp`, w: 1400, h: 933 },
+  hutJalan: { full: `${OPT_DIR}2026/jalansehat-02.webp`, thumb: `${THUMB_DIR}2026/jalansehat-02.webp`, w: 1400, h: 933 },
+  hutGroup: { full: `${OPT_DIR}2026/jalansehat-01.webp`, thumb: `${THUMB_DIR}2026/jalansehat-01.webp`, w: 1200, h: 800 },
+  ramadhan: { full: `${OPT_DIR}2026/ramadhan-01.webp`, thumb: `${THUMB_DIR}2026/ramadhan-01.webp`, w: 960, h: 1280 },
+  bukber: { full: `${OPT_DIR}2026/bukber-01.webp`, thumb: `${THUMB_DIR}2026/bukber-01.webp`, w: 1050, h: 1400 },
+  kerjaBakti: { full: `${OPT_DIR}2026/kerjabakti-02.webp`, thumb: `${THUMB_DIR}2026/kerjabakti-02.webp`, w: 788, h: 1400 },
+  piknik: { full: `${OPT_DIR}2026/piknik-01.webp`, thumb: `${THUMB_DIR}2026/piknik-01.webp`, w: 960, h: 1280 },
+  bts: { full: `${OPT_DIR}2026/serbaserbi-03.webp`, thumb: `${THUMB_DIR}2026/serbaserbi-03.webp`, w: 788, h: 1400 },
 };
 
 const DATA = {
   agenda: [
     {
-      title: 'Kerja bakti dusun',
-      desc: 'Membersihkan jalan lingkungan dan saluran air bersama warga Padukuhan Ngabean.',
-      media: 'siang',
-      status: 'Jadwal belum ditentukan',
-      location: 'Lokasi menyusul',
-      detail: 'Contoh susunan agenda. Waktu pelaksanaan, titik kumpul, dan narahubung menunggu pengumuman resmi pengurus.',
-    },
-    {
-      title: 'Latihan seni pemuda',
-      desc: 'Menyiapkan penampilan kreatif bersama untuk agenda kegiatan dusun.',
-      media: 'kanan',
-      status: 'Jadwal belum ditentukan',
-      location: 'Lokasi menyusul',
-      detail: 'Contoh susunan agenda. Jadwal latihan dan koordinator kegiatan akan diinformasikan setelah dikonfirmasi pengurus.',
-    },
-    {
-      title: 'Rembuk bulanan',
-      desc: 'Menyusun rencana kegiatan bersama dan membagi tugas antaranggota.',
-      media: 'kiri',
-      status: 'Jadwal belum ditentukan',
-      location: 'Lokasi menyusul',
-      detail: 'Contoh susunan agenda. Tanggal dan tempat pertemuan menunggu keputusan pengurus Muda Bhakti Ngabean.',
+      badge: 'Rutin Bulanan',
+      headline: 'Pekan ke-2',
+      sub: 'Setiap bulan',
+      title: 'Kerja Bakti & Pemilahan Sampah Rutin',
+      desc: 'Kegiatan rutin pengumpulan serta pemilahan sampah dan bersih lingkungan bersama masyarakat Padukuhan Ngabean.',
+      media: 'kerjaBakti',
+      meta: 'Kegiatan kemasyarakatan · Rutin bulanan',
+      detail: 'Agenda kemasyarakatan rutin yang berlangsung setiap pekan kedua tiap bulan. Waktu kumpul dan teknis pelaksanaan diinformasikan melalui koordinasi warga dan pengurus.',
     },
   ],
   news: [
     {
-      category: 'Dokumentasi',
-      title: 'Merah putih di Dusun Ngabean',
-      desc: 'Pemuda Muda Bhakti Ngabean berkumpul dan berfoto bersama dalam peringatan HUT RI ke-81 tahun 2026.',
-      media: 'malam',
+      category: 'HUT RI 2026 · Masyarakat',
+      title: 'Dokumentasi Peringatan HUT RI 2026',
+      desc: 'Rangkaian kegiatan bersama masyarakat Padukuhan Ngabean: malam puncak, penghormatan, jalan sehat, senam bersama, perlombaan, dan cek kesehatan warga.',
+      media: 'hutMalam',
       variant: 'lead-news',
-      detail: 'Foto diambil pada malam puncak peringatan HUT RI ke-81 di Dusun Ngabean. Naskah liputan lengkap akan ditulis oleh pengurus.',
+      detail: 'Seluruh rangkaian foto dan video aftermovie peringatan HUT RI 2026 terhimpun dalam satu kategori pada halaman Arsip Galeri.',
     },
     {
-      category: 'Contoh kabar',
-      title: 'Belajar menjadi panitia',
-      desc: 'Berbagi peran agar kegiatan dusun berjalan tertib dan terasa ringan dikerjakan bersama.',
-      media: 'kanan',
+      category: 'Ramadan & Bukber · 2026',
+      title: 'Kebersamaan dalam Kegiatan Ramadan',
+      desc: 'Partisipasi pemuda dalam kegiatan Ramadan masyarakat serta agenda buka puasa bersama internal Muda Bhakti Ngabean.',
+      media: 'ramadhan',
       variant: 'row',
-      detail: 'Teks contoh untuk tata letak berita pendukung. Artikel resmi menunggu publikasi pengurus.',
+      detail: 'Momen kegiatan Ramadan bersama masyarakat dibedakan dari kegiatan buka puasa bersama yang bersifat internal pemuda.',
     },
     {
-      category: 'Contoh pengumuman',
-      title: 'Ayo ikut kerja bakti',
-      desc: 'Mari hadir membawa peralatan seadanya dan menjaga semangat gotong royong.',
-      media: 'kiri',
+      category: 'Rutin · Masyarakat',
+      title: 'Semangat Gotong Royong melalui Kerja Bakti Rutin',
+      desc: 'Pengumpulan dan pemilahan sampah bersama warga setiap pekan kedua setiap bulan.',
+      media: 'kerjaBakti',
       variant: 'row',
-      detail: 'Teks contoh pengumuman. Tanggal dan lokasi resmi akan diperbarui setelah diumumkan pengurus.',
+      detail: 'Kerja bakti rutin menjadi wujud kepedulian sosial dan kelestarian lingkungan yang melibatkan warga lintas usia.',
+    },
+    {
+      category: 'Internal Pemuda · 2026',
+      title: 'Kegiatan Kebersamaan Pemuda',
+      desc: 'Rekreasi pantai bersama anggota Muda Bhakti Ngabean setelah rangkaian peringatan HUT RI 2026.',
+      media: 'piknik',
+      variant: 'row',
+      detail: 'Kegiatan internal untuk mempererat kekompakan dan solidaritas antaranggota organisasi.',
+    },
+    {
+      category: 'Kreativitas · Internal',
+      title: 'Behind the Scenes Pembuatan Aftermovie',
+      desc: 'Dokumentasi di balik layar produksi video rekap HUT RI 2026 oleh tim dokumentasi pemuda.',
+      media: 'bts',
+      variant: 'row',
+      detail: 'Mencerminkan semangat inovasi digital, kolaborasi kreatif, dan dokumentasi mandiri generasi muda Ngabean.',
     },
   ],
 };
 
-function renderImg(key, alt) {
+function renderThumb(key, alt) {
   const m = MEDIA[key];
-  return `<img src="${m.src}" alt="${alt}" loading="lazy" width="${m.w}" height="${m.h}">`;
+  return `<img src="${m.thumb}" alt="${alt}" loading="lazy" width="${m.w}" height="${m.h}">`;
 }
 
 const agendaEl = document.querySelector('[data-list="agenda"]');
 if (agendaEl) {
-  agendaEl.innerHTML = DATA.agenda
-    .map(
-      (item) => `
+  agendaEl.innerHTML =
+    DATA.agenda
+      .map(
+        (item) => `
       <li class="ticket reveal">
         <div class="date">
-          <span class="date-badge">Segera</span>
-          <b>Belum dijadwalkan</b>
-          <span>${item.status}</span>
+          <span class="date-badge">${item.badge}</span>
+          <b>${item.headline}</b>
+          <span>${item.sub}</span>
         </div>
         <div class="ticket-body">
           <h3>${item.title}</h3>
           <p>${item.desc}</p>
-          <p class="meta">${item.location} · Contoh agenda</p>
+          <p class="meta">${item.meta}</p>
           <details>
             <summary>Lihat detail</summary>
             <p>${item.detail}</p>
           </details>
         </div>
         <div class="ticket-media">
-          ${renderImg(item.media, `Dokumentasi terkait: ${item.title}`)}
+          ${renderThumb(item.media, `Dokumentasi: ${item.title}`)}
         </div>
       </li>`
-    )
-    .join('');
+      )
+      .join('') +
+    `<li class="agenda-empty reveal">
+      <div>
+        <strong>Agenda mendatang lainnya belum diumumkan</strong>
+        <p>Untuk menjaga akurasi informasi, kegiatan terdahulu ditempatkan di bagian Berita dan Arsip Galeri. Ikuti Instagram, TikTok, atau hubungi WhatsApp resmi untuk informasi agenda terbaru.</p>
+      </div>
+      <a class="btn btn-light" href="#kontak">Lihat Kanal Resmi</a>
+    </li>`;
 }
 
 const newsEl = document.querySelector('[data-list="news"]');
@@ -101,7 +116,7 @@ if (newsEl) {
   const renderNewsCard = (item) => `
     <article class="news ${item.variant} reveal">
       <div class="news-media">
-        ${renderImg(item.media, `Dokumentasi: ${item.title}`)}
+        ${renderThumb(item.media, `Dokumentasi: ${item.title}`)}
       </div>
       <div>
         <p class="meta">${item.category}</p>

@@ -10,11 +10,13 @@ if (shots.length && lightbox) {
 
   const show = (index) => {
     current = (index + shots.length) % shots.length;
-    const source = shots[current].querySelector('img');
-    const clone = source.cloneNode(true);
-    clone.removeAttribute('loading');
-    stage.replaceChildren(clone);
-    captionEl.textContent = shots[current].dataset.caption || source.alt || '';
+    const btn = shots[current];
+    const source = btn.querySelector('img');
+    const img = document.createElement('img');
+    img.src = btn.dataset.full || source.currentSrc || source.src;
+    img.alt = source.alt || '';
+    stage.replaceChildren(img);
+    captionEl.textContent = btn.dataset.caption || source.alt || '';
     countEl.textContent = `${current + 1} / ${shots.length}`;
   };
 
