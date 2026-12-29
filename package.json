@@ -1,0 +1,21 @@
+{
+  "name": "muda-bhakti-ngabean",
+  "version": "1.0.0",
+  "description": "Website publik komunitas pemuda Muda Bhakti Ngabean, sebagai pusat informasi, dokumentasi kegiatan, dan media komunikasi dengan masyarakat.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fahrryyy/mudabhaktingabean.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Fahrryyy/mudabhaktingabean/issues"
+  },
+  "homepage": "https://github.com/Fahrryyy/mudabhaktingabean#readme"
+}

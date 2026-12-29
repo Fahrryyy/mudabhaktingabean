@@ -97,9 +97,12 @@
   .vm-sheet,
   .video-showcase,
   .newsgrid,
-  .cta .container,
-  .footer .container {
+  .cta .container {
     grid-template-columns: 1fr;
+  }
+
+  .footer .container {
+    grid-template-columns: 1fr 1fr;
   }
 
   .lead-news {
@@ -178,8 +181,17 @@
   }
 
   .portrait-card-sm {
-    max-width: 100%;
-    margin-left: 0;
+    max-width: 18.5rem;
+    margin-inline: auto;
+  }
+
+  .footer .container {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-email-link span {
+    overflow-wrap: anywhere;
+    word-break: normal;
   }
 
   .bento,

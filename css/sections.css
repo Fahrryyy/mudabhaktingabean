@@ -55,25 +55,28 @@
 
 .portrait-frame {
   position: relative;
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  border: 1px solid var(--line);
-  background: var(--paper);
-  box-shadow: var(--shadow-sm);
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  overflow: visible;
 }
 
 .portrait-frame img {
   width: 100%;
-  aspect-ratio: 4 / 4.25;
-  object-fit: cover;
-  object-position: 50% 16%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  object-position: center bottom;
   display: block;
+  background: transparent;
+  filter: drop-shadow(0 16px 18px rgba(53, 27, 23, 0.12));
 }
 
 .portrait-card-sm {
-  max-width: 22.5rem;
+  max-width: 24rem;
   margin-left: auto;
   width: 100%;
+  align-self: end;
 }
 
 /* =========================================================
@@ -944,8 +947,8 @@
 
 .footer .container {
   display: grid;
-  grid-template-columns: 1.25fr 0.65fr 1.3fr 1.05fr;
-  gap: clamp(1.75rem, 3.2vw, 2.5rem);
+  grid-template-columns: minmax(14.5rem, 1.35fr) minmax(8.5rem, 0.72fr) minmax(15.5rem, 1.2fr) minmax(12.5rem, 1fr);
+  gap: clamp(1.5rem, 2.6vw, 2.25rem) clamp(1.75rem, 3vw, 2.75rem);
   align-items: start;
 }
 
@@ -959,28 +962,52 @@
   display: inline-flex;
   align-items: center;
   gap: 0.55rem;
+  max-width: 100%;
   font-size: var(--fs-sm);
   font-weight: 600;
   color: rgba(255, 248, 239, 0.9);
   padding-block: 0.15rem;
-  overflow-wrap: anywhere;
   cursor: pointer;
-  transition: color var(--t-fast) var(--ease-soft), transform var(--t-fast) var(--ease-out);
+  transition: color var(--t-fast) var(--ease-soft), opacity var(--t-fast) var(--ease-soft);
+}
+
+.email-link,
+.email-link:hover,
+.email-link:focus,
+.email-link:visited,
+.footer-email-link,
+.footer-email-link:hover,
+.footer-email-link:focus,
+.footer-email-link:visited,
+.footer-email-link span,
+.footer-email-link:hover span {
+  text-decoration: none;
+}
+
+.email-link,
+.email-link:visited,
+.footer-email-link,
+.footer-email-link:visited,
+.footer-email-link span {
+  color: rgba(255, 248, 239, 0.9);
 }
 
 .footer-email-link span {
-  text-decoration: underline;
-  text-decoration-color: rgba(255, 187, 92, 0.48);
-  text-underline-offset: 3px;
+  overflow-wrap: normal;
+  word-break: keep-all;
 }
 
-.footer-contact-link:hover {
+.footer-contact-link:hover,
+.email-link:hover {
   color: var(--yellow);
-  transform: translateX(3px);
+  opacity: 0.92;
 }
 
-.footer-email-link:hover span {
-  text-decoration-color: var(--yellow);
+.footer-email-link:hover,
+.footer-email-link:hover span,
+.email-link:hover {
+  color: var(--yellow);
+  text-decoration: none;
 }
 
 .footer-contact-link .icon {
@@ -1067,11 +1094,16 @@
 }
 
 .footer-logo {
-  width: 3.25rem;
+  width: 3.35rem;
   height: auto;
   display: block;
   flex-shrink: 0;
-  background: transparent;
+  object-fit: contain;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0;
 }
 
 .footer h2 {
