@@ -1,0 +1,2 @@
+import { AdminModule } from "@/components/admin/module";
+export default function GalleryAdmin() { return <AdminModule title="Galeri" description="Kelola album, foto, caption, urutan, sampul, dan status publikasi dokumentasi." fields={[{ name: "title", label: "Nama album" }, { name: "slug", label: "Slug" }, { name: "cover_image", label: "Sampul album", type: "file" }, { name: "images", label: "Tambah foto", type: "file" }, { name: "description", label: "Deskripsi", type: "textarea" }]} />; }

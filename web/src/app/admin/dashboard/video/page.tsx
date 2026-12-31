@@ -1,0 +1,2 @@
+import { AdminModule } from "@/components/admin/module";
+export default function VideoAdmin() { return <AdminModule title="Video" description="Kelola URL video, judul, deskripsi, thumbnail, dan status publikasi." fields={[{ name: "title", label: "Judul" }, { name: "video_url", label: "URL YouTube atau platform video", type: "url" }, { name: "thumbnail_url", label: "URL thumbnail", type: "url" }, { name: "description", label: "Deskripsi", type: "textarea" }]} />; }

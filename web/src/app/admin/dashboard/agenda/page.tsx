@@ -1,0 +1,2 @@
+import { AdminModule } from "@/components/admin/module";
+export default function EventsAdmin() { return <AdminModule title="Agenda" description="Kelola agenda terjadwal, deskripsi, waktu, lokasi, gambar, dan status publikasi." fields={[{ name: "title", label: "Judul" }, { name: "slug", label: "Slug" }, { name: "event_date", label: "Tanggal dan waktu", type: "date" }, { name: "location", label: "Lokasi" }, { name: "cover_image", label: "Gambar sampul", type: "file" }, { name: "description", label: "Deskripsi", type: "textarea" }]} />; }

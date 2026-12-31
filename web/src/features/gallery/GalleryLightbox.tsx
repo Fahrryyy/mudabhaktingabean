@@ -1,0 +1,6 @@
+"use client";
+import Image from "next/image";
+import { useEffect, useState } from "react";
+
+type GalleryImage = { src: string; alt: string };
+export function GalleryLightbox({ images }: { images: GalleryImage[] }) { const [active, setActive] = useState<number | null>(null); useEffect(() => { const close = (event: KeyboardEvent) => { if (event.key === "Escape") setActive(null); }; document.addEventListener("keydown", close); return () => document.removeEventListener("keydown", close); }, []); return <><div className="mosaic-grid">{images.map((image, index) => <button type="button" key={image.src} onClick={() => setActive(index)} aria-label={`Buka ${image.alt}`}><Image src={image.src} alt={image.alt} width={1400} height={933} /></button>)}</div>{active !== null && <div className="lightbox" role="dialog" aria-modal="true" aria-label="Penampil foto" onClick={() => setActive(null)}><div className="lightbox-panel" onClick={(event) => event.stopPropagation()}><button className="lightbox-close" type="button" onClick={() => setActive(null)} aria-label="Tutup">×</button><Image src={images[active].src} alt={images[active].alt} width={1400} height={933} /><p>{images[active].alt}</p></div></div>}</>; }

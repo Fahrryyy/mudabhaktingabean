@@ -1,0 +1,2 @@
+import { AdminModule } from "@/components/admin/module";
+export default function NewsAdmin() { return <AdminModule title="Berita" description="Kelola judul, slug, kategori, ringkasan, isi, gambar, dan status publikasi berita." fields={[{ name: "title", label: "Judul" }, { name: "slug", label: "Slug" }, { name: "category", label: "Kategori" }, { name: "featured_image", label: "Gambar unggulan", type: "file" }, { name: "excerpt", label: "Ringkasan", type: "textarea" }, { name: "content", label: "Isi berita", type: "textarea" }]} />; }

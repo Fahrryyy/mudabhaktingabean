@@ -1,0 +1,4 @@
+import Link from "next/link";
+import Image from "next/image";
+import { albums } from "@/lib/content";
+export default function GaleriPage() { return <main className="section bg-[var(--paper)]"><div className="site-container"><p className="kicker">Arsip galeri</p><h1 className="mt-3 text-4xl font-extrabold sm:text-5xl">Potret kegiatan Muda Bhakti Ngabean</h1><div className="mt-10 grid gap-6 md:grid-cols-3">{albums.map((album) => <article key={album.slug} className="overflow-hidden rounded-2xl bg-white"><Image src={album.images[0].src} alt={album.images[0].alt} width={1400} height={933} className="aspect-[4/3] w-full object-cover" /><div className="p-5"><h2 className="text-2xl font-extrabold">{album.title}</h2><p className="mt-2 text-[var(--ink-soft)]">{album.description}</p><Link href={`/galeri/${album.slug}`} className="mt-4 inline-flex min-h-11 items-center font-bold text-[var(--red)]">Buka album →</Link></div></article>)}</div></div></main>; }

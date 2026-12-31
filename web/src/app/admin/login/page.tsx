@@ -1,0 +1,6 @@
+import Link from "next/link";
+
+export default function LoginPage() {
+  const configured = Boolean(process.env.NEXT_PUBLIC_SUPABASE_URL && process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY);
+  return <main className="grid min-h-screen place-items-center bg-[var(--paper)] px-4"><section className="w-full max-w-md rounded-2xl bg-white p-8 shadow-lg"><p className="kicker">Admin</p><h1 className="mt-3 text-3xl font-extrabold">Masuk dashboard</h1>{configured ? <form className="mt-8 space-y-5" action="/api/auth/login" method="post"><label className="block font-bold">Email<input required type="email" name="email" className="mt-2 min-h-11 w-full rounded-lg border border-[var(--line)] px-3" /></label><label className="block font-bold">Kata sandi<input required type="password" name="password" className="mt-2 min-h-11 w-full rounded-lg border border-[var(--line)] px-3" /></label><button className="min-h-11 w-full rounded-full bg-[var(--red)] px-5 font-bold text-white" type="submit">Masuk</button></form> : <p className="mt-6 rounded-lg border-l-4 border-[var(--orange)] bg-[var(--paper)] p-4 text-[var(--ink-soft)]">Supabase belum dikonfigurasi. Tambahkan environment variables lokal sebelum login digunakan.</p>}<Link className="mt-6 inline-block font-bold text-[var(--red)]" href="/">← Kembali ke website</Link></section></main>;
+}
