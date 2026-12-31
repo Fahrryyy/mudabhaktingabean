@@ -1,7 +1,6 @@
 export const navigation = [
   { label: "Beranda", href: "/" },
   { label: "Profil", href: "/#profil" },
-  { label: "Program", href: "/#program" },
   { label: "Kegiatan", href: "/#kegiatan" },
   { label: "Berita", href: "/berita" },
   { label: "Video", href: "/#video" },

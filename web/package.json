@@ -19,7 +19,6 @@
   },
   "devDependencies": {
     "@babel/core": "^7.29.21",
-    "@next/swc-win32-x64-msvc": "^16.5.3",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",
