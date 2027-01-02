@@ -41,3 +41,11 @@
 5. Test responsive layouts.
 6. Review and refine visual quality.
 7. Only declare completion after testing.
+
+## Repository Architecture
+- Existing Phase 1 static website remains at repository root.
+- Keep `index.html`, `pages/`, `assets/`, `css/`, `js/`, `.vscode/`, and root `package.json` unchanged unless explicitly approved.
+- Phase 2 Next.js work belongs in `next-app/` with independent dependencies and configuration.
+- `PRD-2.md` is the primary reference for Phase 2.
+- Do not modify Netlify, DNS, or production deployment configuration without approval.
+- Do not implement Phase 3 organization management features.
